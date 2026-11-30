@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simulacro AWS Cloud Practitioner — Moodle Quiz</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Barra superior estilo Moodle + AWS -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-badge">AWS</span>
+        <div class="brand-text">
+          <h1>Simulacro AWS Cloud Practitioner</h1>
+          <span class="brand-sub">Plataforma de Evaluación Tipo Moodle</span>
+        </div>
+      </div>
+      <div class="topbar-actions" id="topbar-actions">
+        <span class="bank-pill" id="bank-count-pill">Banco: 65 preguntas</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- ==================== VISTA 1: INICIO / DASHBOARD ==================== -->
+    <section id="view-home" class="view active">
+      <div class="card hero-card">
+        <div class="hero-header">
+          <div>
+            <span class="tag-course">Certificación CLF-C02</span>
+            <h2>Simulacro Oficial de Práctica — AWS Cloud Practitioner</h2>
+            <p class="muted">
+              Evalúa tus conocimientos con el formato oficial del examen. Cada intento selecciona
+              <strong>65 preguntas aleatorias</strong> de tu banco actual y requiere al menos un
+              <strong>75% (49/65)</strong> para aprobar.
+            </p>
+          </div>
+        </div>
+
+        <div class="rules-grid">
+          <div class="rule-box">
+            <span class="rule-label">Total de preguntas</span>
+            <strong class="rule-value" id="home-total-q">65</strong>
+          </div>
+          <div class="rule-box">
+            <span class="rule-label">Nota de aprobación</span>
+            <strong class="rule-value">75% <small>(49/65)</small></strong>
+          </div>
+          <div class="rule-box">
+            <span class="rule-label">Tiempo límite</span>
+            <strong class="rule-value">90 min</strong>
+          </div>
+          <div class="rule-box">
+            <span class="rule-label">Banco disponible</span>
+            <strong class="rule-value" id="home-bank-size">65</strong>
+          </div>
+        </div>
+
+        <div class="config-panel">
+          <h3>Configuración del intento</h3>
+          <div class="mode-selector">
+            <label class="mode-card selected" id="label-mode-exam">
+              <input type="radio" name="quiz-mode" value="exam" checked />
+              <div class="mode-title">Modo Examen (Simulacro real)</div>
+              <p>Temporizador de 90 minutos. Sin pistas hasta finalizar y enviar el intento.</p>
+            </label>
+            <label class="mode-card" id="label-mode-practice">
+              <input type="radio" name="quiz-mode" value="practice" />
+              <div class="mode-title">Modo Práctica (Estudio)</div>
+              <p>Sin límite de tiempo. Permite comprobar cada respuesta y ver la explicación al instante.</p>
+            </label>
+          </div>
+
+          <div class="toggles-row">
+            <label class="checkbox-inline">
+              <input type="checkbox" id="opt-shuffle-questions" checked />
+              <span>Mezclar orden de las preguntas</span>
+            </label>
+            <label class="checkbox-inline">
+              <input type="checkbox" id="opt-shuffle-options" checked />
+              <span>Mezclar orden de las opciones</span>
+            </label>
+          </div>
+
+          <div class="start-actions">
+            <button id="btn-start-quiz" class="btn btn-primary btn-lg">
+              Comenzar intento ahora
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Historial de intentos -->
+      <div class="card history-card">
+        <div class="card-header-row">
+          <h3>Historial de intentos anteriores</h3>
+          <button id="btn-clear-history" class="btn btn-ghost btn-sm" style="display:none;">
+            Limpiar historial
+          </button>
+        </div>
+        <div id="history-container">
+          <p class="muted empty-msg">Aún no has completado ningún intento.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VISTA 2: EXAMEN (ESTILO MOODLE) ==================== -->
+    <section id="view-quiz" class="view">
+      <div class="quiz-layout">
+        <!-- Columna izquierda: Pregunta -->
+        <div class="quiz-main">
+          <div class="moodle-question-wrapper">
+            <!-- Panel de metadatos de pregunta (izquierda clásica de Moodle) -->
+            <aside class="q-meta-box">
+              <div class="q-meta-num">Pregunta <strong id="q-number">1</strong></div>
+              <div class="q-meta-status" id="q-status-text">Sin responder aún</div>
+              <div class="q-meta-points">Puntúa como 1,00</div>
+              <button id="btn-flag" class="btn-flag" type="button" title="Marcar pregunta para revisar después">
+                <span class="flag-icon">⚑</span>
+                <span id="btn-flag-text">Marcar pregunta</span>
+              </button>
+            </aside>
+
+            <!-- Cuerpo de la pregunta -->
+            <div class="q-body-card">
+              <div class="q-badge-row" id="q-badge-row"></div>
+              <div class="q-text" id="q-text"></div>
+              <div class="q-options" id="q-options"></div>
+
+              <!-- Botón comprobar (solo en Modo Práctica) -->
+              <div class="practice-bar" id="practice-bar" style="display:none;">
+                <button id="btn-check-answer" class="btn btn-outline-accent btn-sm" type="button">
+                  Comprobar respuesta
+                </button>
+              </div>
+
+              <!-- Retroalimentación inmediata (solo en Modo Práctica) -->
+              <div class="feedback-box" id="practice-feedback" style="display:none;"></div>
+            </div>
+          </div>
+
+          <!-- Controles de navegación inferior -->
+          <div class="quiz-footer-nav">
+            <button id="btn-prev" class="btn btn-secondary" type="button">← Página anterior</button>
+            <div class="quiz-progress-inline">
+              <span id="q-progress-text">Pregunta 1 de 65</span>
+            </div>
+            <button id="btn-next" class="btn btn-primary" type="button">Siguiente página →</button>
+          </div>
+        </div>
+
+        <!-- Columna derecha: Navegación por el cuestionario -->
+        <aside class="quiz-sidebar">
+          <div class="card sidebar-card">
+            <div class="timer-box" id="timer-box">
+              <span class="timer-label">Tiempo restante</span>
+              <strong class="timer-value" id="timer-display">01:30:00</strong>
+            </div>
+
+            <div class="nav-header">
+              <h3>Navegación por el cuestionario</h3>
+              <span class="nav-stats" id="nav-answered-count">0 / 65 respondidas</span>
+            </div>
+
+            <div class="nav-grid" id="nav-grid"></div>
+
+            <div class="nav-legend">
+              <span><i class="dot dot-current"></i> Actual</span>
+              <span><i class="dot dot-answered"></i> Respondida</span>
+              <span><i class="dot dot-flagged"></i> Marcada</span>
+              <span><i class="dot dot-unanswered"></i> Sin responder</span>
+            </div>
+
+            <div class="sidebar-actions">
+              <button id="btn-go-summary" class="btn btn-accent btn-block" type="button">
+                Terminar intento...
+              </button>
+              <button id="btn-quit-quiz" class="btn btn-ghost btn-block btn-sm" type="button">
+                Cancelar y volver al inicio
+              </button>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ==================== VISTA 3: RESUMEN DEL INTENTO ==================== -->
+    <section id="view-summary" class="view">
+      <div class="card summary-card">
+        <div class="summary-header">
+          <div>
+            <h2>Resumen del intento</h2>
+            <p class="muted">Revisa el estado de tus respuestas antes de enviar definitivamente el cuestionario.</p>
+          </div>
+          <div class="summary-counters">
+            <span class="pill pill-answered" id="sum-answered">0 respondidas</span>
+            <span class="pill pill-unanswered" id="sum-unanswered">65 sin responder</span>
+            <span class="pill pill-flagged" id="sum-flagged">0 marcadas</span>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table class="moodle-table">
+            <thead>
+              <tr>
+                <th>Pregunta</th>
+                <th>Estado</th>
+                <th>Marcada</th>
+                <th>Acción</th>
+              </tr>
+            </thead>
+            <tbody id="summary-tbody"></tbody>
+          </table>
+        </div>
+
+        <div class="summary-footer">
+          <button id="btn-return-attempt" class="btn btn-secondary" type="button">
+            ← Volver al intento
+          </button>
+          <button id="btn-submit-exam" class="btn btn-primary btn-lg" type="button">
+            Enviar todo y terminar
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VISTA 4: RESULTADOS Y REVISIÓN ==================== -->
+    <section id="view-results" class="view">
+      <div class="card results-banner" id="results-banner">
+        <div class="results-status-badge" id="results-status-badge">APROBADO</div>
+        <h2 id="results-headline">¡Felicidades! Has aprobado el simulacro</h2>
+        <p class="muted" id="results-subtext"></p>
+
+        <div class="results-stats-grid">
+          <div class="stat-box">
+            <span class="stat-label">Calificación</span>
+            <strong class="stat-value" id="res-percentage">0%</strong>
+          </div>
+          <div class="stat-box">
+            <span class="stat-label">Respuestas correctas</span>
+            <strong class="stat-value" id="res-score">0 / 65</strong>
+          </div>
+          <div class="stat-box">
+            <span class="stat-label">Mínimo requerido</span>
+            <strong class="stat-value">75% (49/65)</strong>
+          </div>
+          <div class="stat-box">
+            <span class="stat-label">Tiempo empleado</span>
+            <strong class="stat-value" id="res-time">00:00</strong>
+          </div>
+        </div>
+
+        <!-- Barra de progreso con marca del 75% -->
+        <div class="score-bar-wrapper">
+          <div class="score-bar-track">
+            <div class="score-bar-fill" id="res-bar-fill" style="width: 0%"></div>
+            <div class="score-bar-pass-mark" title="Mínimo para aprobar: 75%">
+              <span>75%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="results-actions">
+          <button id="btn-new-attempt" class="btn btn-primary" type="button">
+            Intentar de nuevo
+          </button>
+          <button id="btn-back-home" class="btn btn-secondary" type="button">
+            Volver al inicio
+          </button>
+        </div>
+      </div>
+
+      <!-- Revisión detallada -->
+      <div class="card review-card">
+        <div class="review-header">
+          <h3>Revisión detallada de preguntas</h3>
+          <div class="filter-tabs" id="review-filters">
+            <button class="filter-btn active" data-filter="all" type="button">Todas</button>
+            <button class="filter-btn" data-filter="incorrect" type="button">Incorrectas</button>
+            <button class="filter-btn" data-filter="correct" type="button">Correctas</button>
+            <button class="filter-btn" data-filter="flagged" type="button">Marcadas ⚑</button>
+          </div>
+        </div>
+        <div id="review-list" class="review-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="questions.js"></script>
+  <script src="app.js"></script>
+</body>
+
+</html>
