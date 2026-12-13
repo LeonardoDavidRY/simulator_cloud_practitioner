@@ -8731,5 +8731,3502 @@ window.QUESTION_BANK = [
     ],
     "multiple": false,
     "explanation": "La transformación organizacional en AWS CAF recomienda realinear los equipos en torno a productos y flujos de valor para agilizar la respuesta a los clientes."
+  },
+  {
+    "id": 573,
+    "question": "Una empresa desea ajustar el tamaño (rightsize) de sus instancias de Amazon EC2. ¿Qué cambio de configuración cumplirá este requisito con la MENOR sobrecarga operativa?",
+    "options": [
+      "Agregar instancias EC2 en otra Zona de Disponibilidad.",
+      "Cambiar el tamaño y el tipo de las instancias EC2 según la utilización.",
+      "Convertir el método de pago de Bajo Demanda a Savings Plans.",
+      "Volver a aprovisionar las instancias EC2 con un tipo de instancia más grande."
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "El ajuste de tamaño (rightsizing) consiste en adaptar el tamaño y tipo de instancia EC2 a la utilización real de la carga de trabajo para optimizar rendimiento y costos."
+  },
+  {
+    "id": 574,
+    "question": "¿Qué servicio de AWS admite la funcionalidad de registro de usuarios y autenticación para aplicaciones móviles y web?",
+    "options": [
+      "Amazon Cognito",
+      "AWS Config",
+      "Amazon GuardDuty",
+      "AWS Systems Manager"
+    ],
+    "correct": [
+      0
+    ],
+    "multiple": false,
+    "explanation": "Amazon Cognito gestiona el registro, inicio de sesión y control de acceso de usuarios para aplicaciones web y móviles."
+  },
+  {
+    "id": 575,
+    "question": "¿Qué beneficio de la nube de AWS ayuda a las empresas a lograr costos de uso más bajos debido al uso agregado de todos los usuarios de AWS?",
+    "options": [
+      "Sin necesidad de adivinar la capacidad",
+      "Capacidad de expandirse globalmente en minutos",
+      "Economías de escala",
+      "Mayor velocidad y agilidad"
+    ],
+    "correct": [
+      2
+    ],
+    "multiple": false,
+    "explanation": "Las economías de escala permiten a AWS reducir costos gracias al volumen masivo de uso agregado de todos sus clientes, trasladando esos ahorros a los usuarios."
+  },
+  {
+    "id": 576,
+    "question": "¿Qué tarea es responsabilidad del cliente según el modelo de responsabilidad compartida de AWS?",
+    "options": [
+      "Aplicar parches al sistema operativo de Amazon DynamoDB.",
+      "Asegurar las ubicaciones de borde de Amazon CloudFront permitiendo acceso físico según el principio de privilegio mínimo.",
+      "Proteger el hardware que ejecuta los servicios de AWS.",
+      "Usar AWS Identity and Access Management (IAM) según el principio de privilegio mínimo."
+    ],
+    "correct": [
+      3
+    ],
+    "multiple": false,
+    "explanation": "El cliente es responsable de la seguridad 'en' la nube, lo que incluye configurar y administrar permisos en AWS IAM siguiendo el principio de privilegio mínimo."
+  },
+  {
+    "id": 577,
+    "question": "Una empresa desea administrar sus recursos en la nube mediante plantillas de infraestructura como código (IaC) y necesita cumplir con requisitos de cumplimiento normativo. ¿Qué servicio de AWS debe usar?",
+    "options": [
+      "AWS Artifact",
+      "AWS Resource Explorer",
+      "AWS License Manager",
+      "AWS Service Catalog"
+    ],
+    "correct": [
+      3
+    ],
+    "multiple": false,
+    "explanation": "AWS Service Catalog permite crear y administrar catálogos de servicios de TI aprobados mediante plantillas IaC, garantizando gobernanza y cumplimiento."
+  },
+  {
+    "id": 578,
+    "question": "Un administrador de sistemas desea monitorear la utilización de CPU de las instancias de Amazon EC2 de una empresa. ¿Qué servicio de AWS puede proporcionar esta información?",
+    "options": [
+      "AWS Config",
+      "AWS Trusted Advisor",
+      "AWS CloudTrail",
+      "Amazon CloudWatch"
+    ],
+    "correct": [
+      3
+    ],
+    "multiple": false,
+    "explanation": "Amazon CloudWatch recopila y monitorea métricas de rendimiento en tiempo real de las instancias EC2, incluida la utilización de CPU."
+  },
+  {
+    "id": 579,
+    "question": "Una empresa desea migrar toda su infraestructura local a la nube de AWS. Antes de la migración, quiere estimar los costos de ejecutar su infraestructura tal como está. ¿Qué servicio o principio de AWS debe usar?",
+    "options": [
+      "AWS Pricing Calculator",
+      "AWS Well-Architected Framework",
+      "Modelo de responsabilidad compartida de AWS",
+      "AWS Cloud Adoption Framework (AWS CAF)"
+    ],
+    "correct": [
+      0
+    ],
+    "multiple": false,
+    "explanation": "AWS Pricing Calculator permite estimar los costos mensuales proyectados de ejecutar la infraestructura en AWS antes de realizar la migración."
+  },
+  {
+    "id": 580,
+    "question": "Un proveedor de software independiente (ISV) desea entregar y compartir sus Amazon Machine Images (AMIs) personalizadas con clientes potenciales. ¿Qué servicio de AWS cumple con estos requisitos?",
+    "options": [
+      "AWS Marketplace",
+      "AWS Data Exchange",
+      "Amazon EC2",
+      "AWS Organizations"
+    ],
+    "correct": [
+      0
+    ],
+    "multiple": false,
+    "explanation": "AWS Marketplace es un catálogo digital que permite a los ISV distribuir, licenciar y monetizar sus AMIs y soluciones de software con clientes de AWS."
+  },
+  {
+    "id": 581,
+    "question": "¿Qué componente debe adjuntarse a una VPC para habilitar el acceso entrante desde Internet?",
+    "options": [
+      "NAT gateway",
+      "VPC endpoint",
+      "Conexión VPN",
+      "Internet gateway"
+    ],
+    "correct": [
+      3
+    ],
+    "multiple": false,
+    "explanation": "Un Internet Gateway (IGW) permite la comunicación entrante y saliente entre las instancias en subredes públicas de una VPC e Internet."
+  },
+  {
+    "id": 582,
+    "question": "¿Qué servicio de AWS respalda la capacidad de una empresa para tratar la infraestructura como código?",
+    "options": [
+      "AWS CodeDeploy",
+      "AWS Elastic Beanstalk",
+      "Amazon API Gateway",
+      "AWS CloudFormation"
+    ],
+    "correct": [
+      3
+    ],
+    "multiple": false,
+    "explanation": "AWS CloudFormation permite modelar y aprovisionar recursos de AWS mediante plantillas declarativas en JSON o YAML (infraestructura como código)."
+  },
+  {
+    "id": 583,
+    "question": "Una empresa está desarrollando una aplicación que recibirá millones de consultas de base de datos por segundo y necesita que el almacén de datos escale para cubrir esa demanda. ¿Qué servicio de AWS cumple con este requisito?",
+    "options": [
+      "Amazon DynamoDB",
+      "AWS Cloud9",
+      "Amazon ElastiCache for Memcached",
+      "Amazon Neptune"
+    ],
+    "correct": [
+      0
+    ],
+    "multiple": false,
+    "explanation": "Amazon DynamoDB es una base de datos NoSQL sin servidor diseñada para escalar automáticamente y ofrecer latencia de milisegundos de un solo dígito a cualquier escala."
+  },
+  {
+    "id": 584,
+    "question": "Un usuario de AWS desea detectar de forma proactiva cuándo una instancia o cuenta podría estar comprometida o si existen amenazas de ataques. ¿Qué servicio de AWS debe elegir?",
+    "options": [
+      "Amazon GuardDuty",
+      "AWS WAF",
+      "AWS Shield",
+      "Amazon Inspector"
+    ],
+    "correct": [
+      0
+    ],
+    "multiple": false,
+    "explanation": "Amazon GuardDuty es un servicio de detección inteligente de amenazas que monitorea continuamente cuentas y cargas de trabajo en busca de actividad maliciosa."
+  },
+  {
+    "id": 585,
+    "question": "¿Qué plan de AWS Support proporciona el conjunto completo de comprobaciones de AWS Trusted Advisor al MENOR costo?",
+    "options": [
+      "AWS Developer Support",
+      "AWS Business Support",
+      "AWS Enterprise On-Ramp Support",
+      "AWS Enterprise Support"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "AWS Business Support es el plan de menor costo que incluye acceso al conjunto completo de comprobaciones de AWS Trusted Advisor."
+  },
+  {
+    "id": 586,
+    "question": "La aplicación de una empresa se ejecuta en instancias de Amazon EC2. La empresa planea una migración parcial a una arquitectura sin servidor el próximo año y desea pagar los recursos por adelantado. ¿Qué opción de compra de AWS optimizará sus costos?",
+    "options": [
+      "Instancias Reservadas Convertibles",
+      "Instancias Spot",
+      "EC2 Instance Savings Plans",
+      "Compute Savings Plan"
+    ],
+    "correct": [
+      3
+    ],
+    "multiple": false,
+    "explanation": "Compute Savings Plans ofrece la máxima flexibilidad y aplica descuentos automáticamente en Amazon EC2, AWS Lambda y AWS Fargate."
+  },
+  {
+    "id": 587,
+    "question": "Una empresa minorista está creando una nueva aplicación móvil y evalúa si hacerlo en un centro de datos local o en la nube de AWS. ¿Cuáles son los beneficios de crear esta aplicación en la nube de AWS? (Seleccione dos).",
+    "options": [
+      "Un gran gasto de capital inicial y bajos gastos variables",
+      "Mayor velocidad para probar nuevos proyectos",
+      "Control completo sobre la seguridad física de la infraestructura",
+      "Flexibilidad para escalar en minutos a medida que la aplicación se vuelve popular",
+      "Capacidad de elegir los centros de datos específicos que alojarán los servidores de la aplicación"
+    ],
+    "correct": [
+      1,
+      3
+    ],
+    "multiple": true,
+    "explanation": "La nube de AWS ofrece mayor agilidad para experimentar con nuevos proyectos y elasticidad para escalar recursos en minutos según la demanda."
+  },
+  {
+    "id": 588,
+    "question": "Una empresa debe archivar sus documentos utilizando un modelo de escritura única y lectura múltiple (WORM) para cumplir con obligaciones legales y normativas. ¿Qué característica de Amazon S3 puede usar?",
+    "options": [
+      "S3 Versioning",
+      "Política de bucket de S3",
+      "S3 Glacier Vault Lock",
+      "Eliminación con autenticación multifactor (MFA Delete) de S3"
+    ],
+    "correct": [
+      2
+    ],
+    "multiple": false,
+    "explanation": "S3 Glacier Vault Lock permite aplicar controles de cumplimiento WORM (Write-Once-Read-Many) que impiden modificar o eliminar archivos bloqueados."
+  },
+  {
+    "id": 589,
+    "question": "Una empresa tiene cargas de trabajo por lotes que deben ejecutarse durante períodos cortos en Amazon EC2. Las cargas pueden tolerar interrupciones y reanudarse donde terminaron. ¿Cuál es la opción de compra de EC2 MÁS rentable?",
+    "options": [
+      "Instancias Reservadas",
+      "Instancias Spot",
+      "Instancias Dedicadas",
+      "Instancias Bajo Demanda (On-Demand)"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "Las instancias Spot aprovechan capacidad no utilizada de EC2 con descuentos de hasta el 90%, ideales para cargas por lotes tolerantes a interrupciones."
+  },
+  {
+    "id": 590,
+    "question": "Una empresa necesita implementar una base de datos PostgreSQL en Amazon RDS que sea altamente disponible y tolerante a fallos. ¿Qué solución de AWS debe utilizar?",
+    "options": [
+      "Amazon RDS con una sola Zona de Disponibilidad",
+      "Instantáneas (snapshots) de Amazon RDS",
+      "Amazon RDS con múltiples Zonas de Disponibilidad (Multi-AZ)",
+      "AWS Database Migration Service (AWS DMS)"
+    ],
+    "correct": [
+      2
+    ],
+    "multiple": false,
+    "explanation": "Amazon RDS Multi-AZ crea una réplica en espera síncrona en otra Zona de Disponibilidad con conmutación por error automática para alta disponibilidad."
+  },
+  {
+    "id": 591,
+    "question": "¿Cuál es la forma MÁS segura de almacenar contraseñas en AWS?",
+    "options": [
+      "Almacenar contraseñas en un bucket de Amazon S3.",
+      "Almacenar contraseñas como parámetros de AWS CloudFormation.",
+      "Almacenar contraseñas en AWS Storage Gateway.",
+      "Almacenar contraseñas en AWS Secrets Manager."
+    ],
+    "correct": [
+      3
+    ],
+    "multiple": false,
+    "explanation": "AWS Secrets Manager cifra las credenciales en reposo con AWS KMS y permite rotarlas y administrarlas de forma segura y centralizada."
+  },
+  {
+    "id": 592,
+    "question": "¿Qué afirmaciones describen con precisión las relaciones entre los componentes de la infraestructura global de AWS? (Seleccione dos).",
+    "options": [
+      "Hay más Regiones de AWS que Zonas de Disponibilidad.",
+      "Hay más ubicaciones de borde (edge locations) que Regiones de AWS.",
+      "Una ubicación de borde es una Zona de Disponibilidad.",
+      "Hay más Regiones de AWS que ubicaciones de borde.",
+      "Hay más Zonas de Disponibilidad que Regiones de AWS."
+    ],
+    "correct": [
+      1,
+      4
+    ],
+    "multiple": true,
+    "explanation": "Cada Región de AWS contiene múltiples Zonas de Disponibilidad, y AWS opera muchas más ubicaciones de borde globales que Regiones."
+  },
+  {
+    "id": 593,
+    "question": "¿Qué servicio de AWS proporciona resolución de DNS?",
+    "options": [
+      "Amazon CloudFront",
+      "Amazon VPC",
+      "Amazon Route 53",
+      "AWS Direct Connect"
+    ],
+    "correct": [
+      2
+    ],
+    "multiple": false,
+    "explanation": "Amazon Route 53 es el servicio web de Sistema de Nombres de Dominio (DNS) altamente disponible y escalable de AWS."
+  },
+  {
+    "id": 594,
+    "question": "Una empresa necesita alojar una aplicación en un área geográfica específica para cumplir con regulaciones. ¿Qué característica de la infraestructura global de AWS le ayudará a cumplir este requisito?",
+    "options": [
+      "Escalabilidad",
+      "Huella global (Global footprint)",
+      "Disponibilidad",
+      "Rendimiento"
+    ],
+    "correct": [
+      2
+    ],
+    "multiple": false,
+    "explanation": "Las Regiones y Zonas de Disponibilidad de AWS permiten alojar aplicaciones en una ubicación geográfica específica manteniendo alta disponibilidad y cumplimiento normativo."
+  },
+  {
+    "id": 595,
+    "question": "Una empresa de comercio electrónico planea trasladar su carga de trabajo del centro de datos a la nube de AWS para admitir patrones de uso altamente dinámicos. ¿Qué beneficios hacen que AWS sea rentable para esta migración? (Seleccione dos).",
+    "options": [
+      "Fiabilidad",
+      "Seguridad",
+      "Elasticidad",
+      "Recursos de pago por uso (Pay-as-you-go)",
+      "Alta disponibilidad"
+    ],
+    "correct": [
+      2,
+      3
+    ],
+    "multiple": true,
+    "explanation": "La elasticidad permite escalar recursos según la demanda variable y el modelo de pago por uso asegura pagar únicamente por lo consumido."
+  },
+  {
+    "id": 596,
+    "question": "Al diseñar cargas de trabajo en AWS para que sigan operativas incluso cuando haya fallos de componentes, ¿cuál es una práctica recomendada de AWS?",
+    "options": [
+      "Realizar pruebas trimestrales de recuperación ante desastres.",
+      "Colocar el componente principal en la región us-east-1.",
+      "Diseñar para la conmutación por error automática hacia recursos en buen estado.",
+      "Diseñar las cargas de trabajo para que quepan en una sola instancia de Amazon EC2."
+    ],
+    "correct": [
+      2
+    ],
+    "multiple": false,
+    "explanation": "Diseñar para la conmutación por error automática hacia recursos saludables minimiza el tiempo de inactividad y garantiza alta disponibilidad."
+  },
+  {
+    "id": 597,
+    "question": "¿Cuál de las siguientes acciones puede realizar AWS Pricing Calculator?",
+    "options": [
+      "Proyectar costos mensuales de AWS.",
+      "Calcular costos históricos de AWS.",
+      "Proporcionar información detallada sobre las estrategias de precios de AWS.",
+      "Dar a los usuarios acceso a sus facturas mensuales."
+    ],
+    "correct": [
+      0
+    ],
+    "multiple": false,
+    "explanation": "AWS Pricing Calculator permite modelar arquitecturas y proyectar los costos mensuales estimados antes de implementarlas en AWS."
+  },
+  {
+    "id": 598,
+    "question": "¿Qué solución de AWS permite a las empresas utilizar protocolos como NFS para almacenar y recuperar objetos en Amazon S3?",
+    "options": [
+      "Amazon FSx for Lustre",
+      "AWS Storage Gateway volume gateway",
+      "AWS Storage Gateway file gateway",
+      "Amazon Elastic File System (Amazon EFS)"
+    ],
+    "correct": [
+      2
+    ],
+    "multiple": false,
+    "explanation": "AWS Storage Gateway File Gateway permite almacenar y recuperar objetos en Amazon S3 utilizando protocolos de archivos estándar como NFS y SMB."
+  },
+  {
+    "id": 599,
+    "question": "Un usuario ha recibido permiso para cambiar su propia contraseña de usuario de IAM. ¿Qué servicios de AWS puede utilizar para cambiar la contraseña? (Seleccione dos).",
+    "options": [
+      "AWS Command Line Interface (AWS CLI)",
+      "AWS Key Management Service (AWS KMS)",
+      "AWS Management Console",
+      "AWS Resource Access Manager (AWS RAM)",
+      "AWS Secrets Manager"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "multiple": true,
+    "explanation": "Un usuario de IAM con los permisos adecuados puede cambiar su propia contraseña a través de la AWS Management Console o mediante la AWS CLI."
+  },
+  {
+    "id": 600,
+    "question": "¿Qué tarea es responsabilidad del cliente según el modelo de responsabilidad compartida de AWS?",
+    "options": [
+      "Aplicar parches a un sistema operativo invitado implementado en una instancia de Amazon EC2.",
+      "Controlar el acceso físico a un centro de datos de AWS.",
+      "Controlar el acceso al hardware subyacente de AWS.",
+      "Aplicar parches a un sistema operativo host implementado en Amazon S3."
+    ],
+    "correct": [
+      0
+    ],
+    "multiple": false,
+    "explanation": "En Amazon EC2, el cliente es responsable de gestionar y aplicar parches al sistema operativo invitado y al software instalado."
+  },
+  {
+    "id": 601,
+    "question": "¿Qué servicio o característica de AWS proporciona un firewall a nivel de subred dentro de una VPC?",
+    "options": [
+      "Grupo de seguridad (Security group)",
+      "ACL de red (Network ACL)",
+      "Interfaz de red elástica (Elastic network interface)",
+      "AWS WAF"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "Las Network ACLs actúan como firewalls sin estado a nivel de subred dentro de una VPC para permitir o denegar tráfico entrante y saliente."
+  },
+  {
+    "id": 602,
+    "question": "Una empresa desea utilizar análisis de video automatizado para identificar a los empleados que acceden a sus oficinas. ¿Qué servicio de AWS cumple con este requisito?",
+    "options": [
+      "Amazon Rekognition",
+      "Amazon Polly",
+      "Amazon Cognito",
+      "AWS Lambda"
+    ],
+    "correct": [
+      0
+    ],
+    "multiple": false,
+    "explanation": "Amazon Rekognition proporciona análisis automatizado de imágenes y videos, incluido reconocimiento facial para identificar personas."
+  },
+  {
+    "id": 603,
+    "question": "Una empresa necesita alojar un servidor web en instancias de Amazon EC2 durante al menos 1 año y el servidor web no puede tolerar interrupciones. ¿Qué opción de compra de EC2 cumplirá estos requisitos de manera MÁS rentable?",
+    "options": [
+      "Instancias Bajo Demanda (On-Demand)",
+      "Instancias Reservadas con pago inicial parcial (Partial Upfront)",
+      "Instancias Spot",
+      "Instancias Reservadas sin pago inicial (No Upfront)"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "Las Instancias Reservadas Partial Upfront garantizan disponibilidad continua durante 1 año y ofrecen un mayor descuento total que las No Upfront."
+  },
+  {
+    "id": 604,
+    "question": "¿Qué pautas son prácticas recomendadas para usar AWS Identity and Access Management (IAM)? (Seleccione dos).",
+    "options": [
+      "Compartir claves de acceso.",
+      "Crear usuarios de IAM individuales.",
+      "Usar políticas en línea en lugar de políticas administradas por el cliente.",
+      "Otorgar privilegios máximos a los usuarios de IAM.",
+      "Usar grupos para asignar permisos a los usuarios de IAM."
+    ],
+    "correct": [
+      1,
+      4
+    ],
+    "multiple": true,
+    "explanation": "Crear usuarios individuales de IAM y asignar permisos a través de grupos son prácticas recomendadas clave para la seguridad y administración en IAM."
+  },
+  {
+    "id": 605,
+    "question": "¿Qué ventaja de la computación en la nube permite a los usuarios escalar recursos hacia arriba y hacia abajo según la carga que soporta una aplicación?",
+    "options": [
+      "Expandirse globalmente en minutos",
+      "Dejar de adivinar la capacidad",
+      "Beneficiarse de economías de escala masivas",
+      "Cambiar gastos fijos por gastos variables"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "'Dejar de adivinar la capacidad' permite escalar recursos dinámicamente hacia arriba o hacia abajo según la demanda real de la aplicación."
+  },
+  {
+    "id": 606,
+    "question": "Una empresa solicita informes de Payment Card Industry (PCI) que validen la eficacia operativa de los controles de seguridad de AWS. ¿Cómo debe obtener estos informes?",
+    "options": [
+      "Contactar a AWS Support.",
+      "Descargar los informes desde AWS Artifact.",
+      "Descargar los informes desde AWS Security Hub.",
+      "Contactar a un Administrador Técnico de Cuentas (TAM) de AWS."
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "AWS Artifact proporciona acceso de autoservicio bajo demanda a los informes de seguridad y cumplimiento de AWS, incluidos los informes PCI y SOC."
+  },
+  {
+    "id": 607,
+    "question": "Una empresa de comercio electrónico desea distribuir el tráfico entre las instancias de Amazon EC2 que alojan su sitio web. ¿Qué servicio o recurso de AWS cumple con estos requisitos?",
+    "options": [
+      "Application Load Balancer",
+      "AWS WAF",
+      "AWS CloudHSM",
+      "AWS Direct Connect"
+    ],
+    "correct": [
+      0
+    ],
+    "multiple": false,
+    "explanation": "Application Load Balancer (ALB) distribuye el tráfico HTTP/HTTPS entrante entre múltiples instancias EC2 en distintas Zonas de Disponibilidad."
+  },
+  {
+    "id": 608,
+    "question": "¿Qué servicios o características de AWS forman la infraestructura global de la nube de AWS? (Seleccione dos).",
+    "options": [
+      "Zonas de Disponibilidad (Availability Zones)",
+      "Amazon ElastiCache",
+      "Regiones de AWS (AWS Regions)",
+      "Amazon S3",
+      "Amazon VPC"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "multiple": true,
+    "explanation": "Las Regiones de AWS y las Zonas de Disponibilidad son los componentes fundamentales de la infraestructura física global de AWS."
+  },
+  {
+    "id": 609,
+    "question": "Según el modelo de responsabilidad compartida de AWS, ¿cuáles de las siguientes son responsabilidades de AWS? (Seleccione dos).",
+    "options": [
+      "Infraestructura de red y virtualización de la infraestructura",
+      "Seguridad de los datos de la aplicación",
+      "Sistemas operativos invitados",
+      "Seguridad física del hardware",
+      "Credenciales y políticas"
+    ],
+    "correct": [
+      0,
+      3
+    ],
+    "multiple": true,
+    "explanation": "AWS es responsable de la seguridad 'de' la nube, lo que incluye la infraestructura de red, la capa de virtualización y la seguridad física del hardware."
+  },
+  {
+    "id": 610,
+    "question": "Una empresa utiliza Amazon Aurora como servicio de base de datos y desea cifrar sus bases de datos y copias de seguridad. ¿Qué parte administra el cifrado de los clústeres y las instantáneas según el modelo de responsabilidad compartida?",
+    "options": [
+      "AWS",
+      "La empresa",
+      "Socios de AWS Marketplace",
+      "Socios externos"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "La empresa (el cliente) es responsable de habilitar y administrar el cifrado de sus datos, clústeres e instantáneas en Amazon Aurora."
+  },
+  {
+    "id": 611,
+    "question": "Una empresa aloja una aplicación web en instancias de Amazon EC2 y desea implementar condiciones personalizadas para filtrar y controlar el tráfico web entrante. ¿Qué servicio de AWS cumple con estos requisitos?",
+    "options": [
+      "Amazon GuardDuty",
+      "AWS WAF",
+      "Amazon Macie",
+      "AWS Shield"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "AWS WAF permite definir reglas personalizadas (Web ACLs) para filtrar y controlar el tráfico HTTP/HTTPS entrante hacia aplicaciones web."
+  },
+  {
+    "id": 612,
+    "question": "Una empresa desea mantener el rendimiento del ancho de banda y proporcionar una experiencia de red más consistente que las conexiones basadas en Internet público. ¿Qué servicio de AWS debe elegir?",
+    "options": [
+      "AWS VPN",
+      "AWS Direct Connect",
+      "Amazon Connect",
+      "Amazon CloudFront"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "AWS Direct Connect establece una conexión de red privada y dedicada que evita el Internet público, brindando ancho de banda y rendimiento más consistentes."
+  },
+  {
+    "id": 613,
+    "question": "Una empresa tiene una carga de trabajo temporal y variable que requiere instancias de Amazon EC2 para manejar ráfagas cortas de trabajo que no pueden detenerse antes de finalizar. ¿Qué opción de compra cumple con estos requisitos?",
+    "options": [
+      "Instancias Spot",
+      "Instancias Bajo Demanda (On-Demand)",
+      "Savings Plan",
+      "Instancias Reservadas"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "Las instancias On-Demand son ideales para cargas temporales y variables que no pueden interrumpirse, sin requerir compromisos a largo plazo."
+  },
+  {
+    "id": 614,
+    "question": "Los empleados de una empresa trabajan desde casa y la empresa desea que utilicen sus dispositivos personales para conectarse a una estación de trabajo administrada en la nube de AWS. ¿Qué servicio de AWS debe usar?",
+    "options": [
+      "Amazon WorkSpaces",
+      "AWS Cloud9",
+      "AWS Outposts",
+      "Amazon Lightsail"
+    ],
+    "correct": [
+      0
+    ],
+    "multiple": false,
+    "explanation": "Amazon WorkSpaces es un servicio administrado de escritorio como servicio (DaaS) que permite acceder de forma segura a escritorios virtuales Windows o Linux desde cualquier dispositivo."
+  },
+  {
+    "id": 615,
+    "question": "Una empresa necesita usar sintaxis SQL para realizar una consulta directa de objetos en un bucket de Amazon S3. ¿Qué servicio de AWS puede usar?",
+    "options": [
+      "AWS Glue",
+      "Amazon Athena",
+      "AWS Lambda",
+      "Amazon Kinesis"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "Amazon Athena es un servicio de consultas interactivas sin servidor que permite analizar datos directamente en Amazon S3 usando SQL estándar."
+  },
+  {
+    "id": 616,
+    "question": "Una empresa utiliza Amazon RDS para una base de datos de productos y desea garantizar que la base de datos sea altamente disponible. ¿Qué característica de Amazon RDS cumple con este requisito?",
+    "options": [
+      "Réplicas de lectura (Read replicas)",
+      "Implementación azul/verde (Blue/green deployment)",
+      "Implementación Multi-AZ",
+      "Instancias Reservadas"
+    ],
+    "correct": [
+      2
+    ],
+    "multiple": false,
+    "explanation": "La implementación Multi-AZ de Amazon RDS mantiene una réplica síncrona en otra Zona de Disponibilidad con conmutación por error automática."
+  },
+  {
+    "id": 617,
+    "question": "¿Qué servicio de AWS proporciona cómputo sin servidor (serverless) para usar con contenedores?",
+    "options": [
+      "Amazon Simple Queue Service (Amazon SQS)",
+      "AWS Fargate",
+      "AWS Elastic Beanstalk",
+      "Amazon SageMaker"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "AWS Fargate es un motor de cómputo sin servidor para contenedores compatible con Amazon ECS y Amazon EKS."
+  },
+  {
+    "id": 618,
+    "question": "Una empresa utiliza varias cuentas de AWS para diferentes equipos y el equipo de finanzas desea recibir una sola factura para todas las cuentas. ¿Qué servicio o herramienta de AWS debe usar?",
+    "options": [
+      "AWS Organizations",
+      "AWS Trusted Advisor",
+      "Cost Explorer",
+      "AWS Budgets"
+    ],
+    "correct": [
+      0
+    ],
+    "multiple": false,
+    "explanation": "AWS Organizations ofrece facturación consolidada, permitiendo recibir una única factura unificada para todas las cuentas miembro."
+  },
+  {
+    "id": 619,
+    "question": "Una empresa necesita un firewall que controle las conexiones de red hacia y desde una sola instancia de Amazon EC2 sin afectar a otras instancias en la misma subred. ¿Qué servicio o característica de AWS puede usar?",
+    "options": [
+      "ACL de red (Network ACL)",
+      "AWS WAF",
+      "Tabla de rutas (Route table)",
+      "Grupo de seguridad (Security group)"
+    ],
+    "correct": [
+      3
+    ],
+    "multiple": false,
+    "explanation": "Los grupos de seguridad actúan como firewalls virtuales con estado a nivel de instancia EC2 individual."
+  },
+  {
+    "id": 620,
+    "question": "Una empresa planea usar instancias de Amazon EC2 como servidores web que la mayoría de los clientes solo utilizarán durante ciertas horas del día. ¿Cómo debe implementar las instancias EC2 para lograr el MENOR costo operativo?",
+    "options": [
+      "En múltiples Zonas de Disponibilidad",
+      "En un grupo de Auto Scaling",
+      "En un grupo de ubicación (placement group)",
+      "En subredes privadas"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "Un grupo de Auto Scaling ajusta automáticamente la cantidad de instancias EC2 según la demanda, reduciendo instancias en horas de baja actividad para minimizar costos."
+  },
+  {
+    "id": 621,
+    "question": "¿Qué beneficio es siempre gratuito con AWS, independientemente del plan de AWS Support del usuario?",
+    "options": [
+      "AWS Developer Support",
+      "Foros de desarrolladores de AWS (AWS Developer Forums)",
+      "Gestión programática de casos",
+      "Administrador Técnico de Cuentas (TAM) de AWS"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "Los foros comunitarios de desarrolladores de AWS (y AWS re:Post) son siempre gratuitos para todos los usuarios sin necesidad de un plan de soporte de pago."
+  },
+  {
+    "id": 622,
+    "question": "Una empresa utiliza instancias de Amazon EC2 para ejecutar una aplicación que debe estar disponible y ejecutándose continuamente durante tres o más años. ¿Qué tipo de instancia EC2 debe comprar para obtener un descuento?",
+    "options": [
+      "Instancias Reservadas",
+      "Instancias Spot",
+      "Instancias Bajo Demanda (On-Demand)",
+      "EC2 Fleet"
+    ],
+    "correct": [
+      0
+    ],
+    "multiple": false,
+    "explanation": "Las Instancias Reservadas ofrecen descuentos significativos (hasta 75%) a cambio de un compromiso de 1 o 3 años para cargas continuas y predecibles."
+  },
+  {
+    "id": 623,
+    "question": "Una empresa necesita realizar una auditoría de la actividad reciente de su cuenta de AWS para investigar quién inició un evento y qué acciones se realizaron. ¿Qué servicio de AWS debe utilizar?",
+    "options": [
+      "AWS Config",
+      "Amazon Rekognition",
+      "AWS CloudTrail",
+      "Amazon Simple Notification Service (Amazon SNS)"
+    ],
+    "correct": [
+      2
+    ],
+    "multiple": false,
+    "explanation": "AWS CloudTrail registra las llamadas a la API realizadas en una cuenta de AWS, permitiendo auditar quién realizó cada acción y cuándo."
+  },
+  {
+    "id": 624,
+    "question": "¿Qué principios de diseño están incluidos en el pilar de Fiabilidad del AWS Well-Architected Framework? (Seleccione dos).",
+    "options": [
+      "Recuperarse automáticamente de los fallos.",
+      "Otorgar a todos acceso para aumentar las cuotas de servicio de AWS.",
+      "Dejar de adivinar la capacidad.",
+      "Diseñar aplicaciones para que se ejecuten en una sola Zona de Disponibilidad.",
+      "Planificar el aumento de cuotas de servicio primero en una Región secundaria de AWS."
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "multiple": true,
+    "explanation": "Recuperarse automáticamente de los fallos y dejar de adivinar la capacidad son principios de diseño clave del pilar de Fiabilidad."
+  },
+  {
+    "id": 625,
+    "question": "Una empresa necesita usar tecnología de AWS para implementar un sitio web estático. ¿Qué solución cumple este requisito con la MENOR sobrecarga operativa?",
+    "options": [
+      "Implementar el sitio web en Amazon EC2.",
+      "Alojar el sitio web en AWS Elastic Beanstalk.",
+      "Implementar el sitio web con Amazon Lightsail.",
+      "Alojar el sitio web en Amazon S3."
+    ],
+    "correct": [
+      3
+    ],
+    "multiple": false,
+    "explanation": "Amazon S3 permite alojar sitios web estáticos directamente sin administrar servidores, ofreciendo la menor sobrecarga operativa y bajo costo."
+  },
+  {
+    "id": 626,
+    "question": "¿Qué recomendación puede proporcionar AWS Cost Explorer para ayudar a reducir costos?",
+    "options": [
+      "Usar un motor de base de datos específico.",
+      "Cambiar el lenguaje de programación de una aplicación.",
+      "Implementar un sistema operativo específico.",
+      "Terminar una instancia inactiva."
+    ],
+    "correct": [
+      3
+    ],
+    "multiple": false,
+    "explanation": "AWS Cost Explorer analiza el uso histórico y proporciona recomendaciones de ajuste de tamaño, como terminar instancias inactivas o infrautilizadas."
+  },
+  {
+    "id": 627,
+    "question": "Una empresa desea implementar una aplicación en múltiples Zonas de Disponibilidad dentro de una sola Región de AWS. ¿Qué beneficio proporcionará esta implementación?",
+    "options": [
+      "Rendimiento de conexión mejorado para clientes globales",
+      "Arquitectura resiliente y una solución altamente disponible",
+      "Reducción de los costos generales de almacenamiento de datos",
+      "Capacidad de apagar una Zona de Disponibilidad durante períodos de baja demanda"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "Implementar en múltiples Zonas de Disponibilidad dentro de una Región proporciona redundancia física, tolerancia a fallos y alta disponibilidad."
+  },
+  {
+    "id": 628,
+    "question": "¿Qué servicio de AWS pueden usar las empresas para suscribirse a fuentes RSS con actualizaciones sobre todos los problemas de los servicios de AWS?",
+    "options": [
+      "Amazon Simple Notification Service (Amazon SNS)",
+      "AWS Health Dashboard",
+      "AWS Config",
+      "AWS CodeCommit"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "AWS Health Dashboard ofrece visibilidad sobre el estado de los servicios de AWS y permite suscribirse a fuentes RSS para recibir actualizaciones en tiempo real."
+  },
+  {
+    "id": 629,
+    "question": "¿Qué plazo de compromiso de Instancias Reservadas de Amazon EC2 brindará a los usuarios el MAYOR ahorro de costos?",
+    "options": [
+      "1 año",
+      "2 años",
+      "3 años",
+      "5 años"
+    ],
+    "correct": [
+      2
+    ],
+    "multiple": false,
+    "explanation": "En Amazon EC2 los plazos estándar de Instancias Reservadas son de 1 año y 3 años; el compromiso de 3 años ofrece el mayor descuento disponible."
+  },
+  {
+    "id": 630,
+    "question": "Una empresa ejecuta análisis de big data y cálculos paralelos masivos en sus servidores de prueba y desarrollo en AWS y puede tolerar interrupciones ocasionales. ¿Cuál es la opción de compra de Amazon EC2 MÁS rentable?",
+    "options": [
+      "Instancias Bajo Demanda (On-Demand)",
+      "Instancias Spot",
+      "Instancias Reservadas",
+      "Savings Plans"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "Las instancias Spot ofrecen hasta un 90% de descuento y son ideales para cargas tolerantes a interrupciones como análisis de big data en entornos de prueba."
+  },
+  {
+    "id": 631,
+    "question": "Una empresa ejecuta instancias de Amazon EC2 en un laboratorio de investigación durante 3 horas cada semana y no pueden interrumpirse. ¿Cuál es la opción de compra de instancias MÁS rentable para estos requisitos?",
+    "options": [
+      "Compute Savings Plan",
+      "Instancias Bajo Demanda (On-Demand)",
+      "Instancias Reservadas Convertibles",
+      "Instancias Spot"
+    ],
+    "correct": [
+      0
+    ],
+    "multiple": false,
+    "explanation": "Un Compute Savings Plan permite obtener descuentos sobre un uso predecible y constante sin riesgo de interrupción."
+  },
+  {
+    "id": 632,
+    "question": "Un nuevo usuario de AWS necesita interactuar con AWS Support mediante llamadas a la API. ¿Qué plan de AWS Support cumplirá este requisito de la manera MÁS rentable?",
+    "options": [
+      "AWS Basic Support",
+      "AWS Developer Support",
+      "AWS Business Support",
+      "AWS Enterprise Support"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "Entre los planes de soporte de pago, AWS Developer Support es el nivel de menor costo."
+  },
+  {
+    "id": 633,
+    "question": "Una empresa migró a la nube de AWS y ahora paga por los servicios según sus necesidades. ¿De qué ventaja de la computación en la nube se está beneficiando?",
+    "options": [
+      "Dejar de gastar dinero en operar y mantener centros de datos",
+      "Aumentar la velocidad y la agilidad",
+      "Expandirse globalmente en minutos",
+      "Cambiar gastos fijos por gastos variables"
+    ],
+    "correct": [
+      3
+    ],
+    "multiple": false,
+    "explanation": "Pagar solo por los recursos consumidos según se necesiten representa cambiar gastos fijos de capital por gastos variables."
+  },
+  {
+    "id": 634,
+    "question": "Una empresa ejecutará una carga de trabajo de cómputo predecible y crítica en instancias de Amazon EC2 durante los próximos 3 años y desea optimizar costos. ¿Qué solución cumplirá estos requisitos?",
+    "options": [
+      "Instancias Spot",
+      "Hosts Dedicados",
+      "Savings Plans",
+      "Instancias Bajo Demanda (On-Demand)"
+    ],
+    "correct": [
+      2
+    ],
+    "multiple": false,
+    "explanation": "Savings Plans ofrece grandes descuentos (hasta 72%) a cambio de un compromiso de uso constante durante 1 o 3 años para cargas críticas y predecibles."
+  },
+  {
+    "id": 635,
+    "question": "Una empresa desea estimar el costo de su solución de arquitectura en AWS antes de la migración. ¿Qué servicio o característica de AWS cumple con este requisito?",
+    "options": [
+      "Amazon Detective",
+      "AWS Budgets",
+      "AWS Resource Explorer",
+      "AWS Pricing Calculator"
+    ],
+    "correct": [
+      3
+    ],
+    "multiple": false,
+    "explanation": "AWS Pricing Calculator es la herramienta gratuita diseñada para modelar y estimar los costos de arquitecturas en AWS antes de migrar."
+  },
+  {
+    "id": 636,
+    "question": "Una empresa desea administrar de forma centralizada el acceso de sus empleados a múltiples cuentas de AWS. ¿Qué servicio o característica de AWS debe usar?",
+    "options": [
+      "AWS Identity and Access Management Access Analyzer",
+      "AWS Secrets Manager",
+      "AWS IAM Identity Center",
+      "AWS Security Token Service (AWS STS)"
+    ],
+    "correct": [
+      2
+    ],
+    "multiple": false,
+    "explanation": "AWS IAM Identity Center (sucesor de AWS SSO) centraliza la gestión de acceso de la fuerza laboral a múltiples cuentas y aplicaciones de AWS."
+  },
+  {
+    "id": 637,
+    "question": "Una universidad recibe una subvención para investigar usando servicios de AWS y decide establecer una asignación mensual para que el dinero dure todo el año escolar. ¿Qué servicio o característica de AWS notificará al equipo si el gasto supera el monto planificado?",
+    "options": [
+      "AWS Budgets",
+      "Cost Explorer",
+      "Etiquetas de asignación de costos",
+      "Categorías de costos"
+    ],
+    "correct": [
+      0
+    ],
+    "multiple": false,
+    "explanation": "AWS Budgets permite definir presupuestos mensuales y enviar alertas automáticas cuando el gasto real o proyectado supera el umbral establecido."
+  },
+  {
+    "id": 638,
+    "question": "Una empresa migró su carga de trabajo a la nube de AWS y desea optimizar los recursos existentes de Amazon EC2. ¿Qué servicios o herramientas de AWS brindan esta funcionalidad? (Seleccione dos).",
+    "options": [
+      "AWS Elastic Beanstalk",
+      "AWS Cost Explorer",
+      "Amazon Detective",
+      "AWS Compute Optimizer",
+      "AWS Billing Conductor"
+    ],
+    "correct": [
+      1,
+      3
+    ],
+    "multiple": true,
+    "explanation": "AWS Cost Explorer y AWS Compute Optimizer analizan la utilización histórica y proporcionan recomendaciones de ajuste de tamaño para optimizar instancias EC2."
+  },
+  {
+    "id": 639,
+    "question": "Una empresa con múltiples cuentas y equipos desea configurar un nuevo entorno de AWS de múltiples cuentas. ¿Qué servicio de AWS admite este requisito?",
+    "options": [
+      "AWS CloudFormation",
+      "AWS Control Tower",
+      "AWS Config",
+      "Amazon Virtual Private Cloud (Amazon VPC)"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "AWS Control Tower automatiza la configuración y gobernanza de un entorno multi-cuenta seguro (landing zone) siguiendo las prácticas recomendadas de AWS."
+  },
+  {
+    "id": 640,
+    "question": "Una empresa necesita acceso a comprobaciones y recomendaciones para seguir las prácticas recomendadas de AWS en optimización de costos, seguridad, tolerancia a fallos, rendimiento y cuotas de servicio. ¿Qué combinación de servicio y plan de soporte cumple con estos requisitos?",
+    "options": [
+      "AWS Trusted Advisor con AWS Developer Support",
+      "AWS Health Dashboard con AWS Enterprise Support",
+      "AWS Trusted Advisor con AWS Business Support",
+      "AWS Health Dashboard con AWS Enterprise On-Ramp Support"
+    ],
+    "correct": [
+      2
+    ],
+    "multiple": false,
+    "explanation": "AWS Trusted Advisor proporciona las comprobaciones en las cinco categorías y requiere AWS Business Support (o superior) para acceder al conjunto completo."
+  },
+  {
+    "id": 641,
+    "question": "¿Qué servicio de AWS ayuda a los usuarios a planificar y rastrear los datos de migración de su inventario de servidores y aplicaciones hacia AWS?",
+    "options": [
+      "Amazon CloudWatch",
+      "AWS DataSync",
+      "AWS Migration Hub",
+      "AWS Application Migration Service"
+    ],
+    "correct": [
+      2
+    ],
+    "multiple": false,
+    "explanation": "AWS Migration Hub proporciona una ubicación centralizada para planificar y hacer seguimiento del progreso de las migraciones de servidores y aplicaciones hacia AWS."
+  },
+  {
+    "id": 642,
+    "question": "¿Qué equipo u oferta de AWS ayuda a los usuarios a acelerar la adopción de la nube mediante compromisos de pago en cualquiera de varias áreas de práctica especializadas?",
+    "options": [
+      "AWS Enterprise Support",
+      "Arquitectos de soluciones de AWS",
+      "AWS Professional Services",
+      "Gerentes de cuenta de AWS"
+    ],
+    "correct": [
+      2
+    ],
+    "multiple": false,
+    "explanation": "AWS Professional Services es una organización global de expertos que ofrece consultoría y proyectos de pago para acelerar la adopción de la nube."
+  },
+  {
+    "id": 643,
+    "question": "Una empresa necesita comprar instancias de Amazon EC2 para respaldar una aplicación que se ejecutará continuamente durante más de 1 año. ¿Qué opción de compra de EC2 cumple estos requisitos de manera MÁS rentable?",
+    "options": [
+      "Instancias Dedicadas",
+      "Instancias Spot",
+      "Instancias Reservadas",
+      "Instancias Bajo Demanda (On-Demand)"
+    ],
+    "correct": [
+      2
+    ],
+    "multiple": false,
+    "explanation": "Las Instancias Reservadas ofrecen grandes descuentos frente a On-Demand para cargas de trabajo continuas y predecibles de 1 a 3 años."
+  },
+  {
+    "id": 644,
+    "question": "¿Qué lenguajes de programación admite actualmente AWS Cloud Development Kit (AWS CDK)? (Seleccione dos).",
+    "options": [
+      "Python",
+      "Swift",
+      "TypeScript",
+      "Ruby",
+      "PHP"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "multiple": true,
+    "explanation": "AWS CDK admite oficialmente lenguajes como TypeScript, JavaScript, Python, Java, C#/.NET y Go."
+  },
+  {
+    "id": 645,
+    "question": "¿Qué servicio o característica de AWS brinda a los usuarios la capacidad de aprovisionar infraestructura de AWS mediante programación?",
+    "options": [
+      "AWS Cloud Development Kit (AWS CDK)",
+      "Amazon CodeGuru",
+      "AWS Config",
+      "AWS CodeCommit"
+    ],
+    "correct": [
+      0
+    ],
+    "multiple": false,
+    "explanation": "AWS CDK permite definir y aprovisionar infraestructura en la nube mediante lenguajes de programación familiares, sintetizándola en plantillas de CloudFormation."
+  },
+  {
+    "id": 646,
+    "question": "¿Qué servicio o característica de AWS permite a una empresa tener su propia sección lógicamente aislada de la nube de AWS?",
+    "options": [
+      "AWS VPN",
+      "Zonas de Disponibilidad",
+      "Amazon Virtual Private Cloud (Amazon VPC)",
+      "Regiones de AWS"
+    ],
+    "correct": [
+      2
+    ],
+    "multiple": false,
+    "explanation": "Amazon VPC permite aprovisionar una sección lógicamente aislada de la nube de AWS donde se lanzan recursos en una red virtual definida por el cliente."
+  },
+  {
+    "id": 647,
+    "question": "¿Cuáles de las siguientes acciones se controlan con AWS Identity and Access Management (IAM)? (Seleccione dos).",
+    "options": [
+      "Controlar el acceso a las API de los servicios de AWS y a otros recursos específicos.",
+      "Proporcionar detección inteligente de amenazas y monitoreo continuo.",
+      "Proteger el entorno de AWS mediante autenticación multifactor (MFA).",
+      "Otorgar acceso a los usuarios a los centros de datos de AWS.",
+      "Proporcionar protección de firewall para aplicaciones contra ataques web comunes."
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "multiple": true,
+    "explanation": "AWS IAM permite controlar el acceso granular a las API y recursos de AWS mediante políticas y reforzar la seguridad con MFA."
+  },
+  {
+    "id": 648,
+    "question": "¿Por qué se utilizan las plantillas de AWS CloudFormation?",
+    "options": [
+      "Para reducir el tiempo de aprovisionamiento mediante la automatización.",
+      "Para transferir infraestructura existente a otra empresa.",
+      "Para reutilizar infraestructura local en la nube de AWS.",
+      "Para implementar una gran infraestructura sin implicaciones de costos."
+    ],
+    "correct": [
+      0
+    ],
+    "multiple": false,
+    "explanation": "Las plantillas de AWS CloudFormation automatizan el aprovisionamiento de recursos de forma repetible y consistente, reduciendo el tiempo y los errores manuales."
+  },
+  {
+    "id": 649,
+    "question": "Una empresa utiliza AWS Identity and Access Management (IAM). ¿Quién puede administrar las claves de acceso del usuario raíz (root) de la cuenta de AWS?",
+    "options": [
+      "Usuarios de IAM en la misma cuenta a los que se les haya otorgado permiso",
+      "Roles de IAM en cualquier cuenta a los que se les haya otorgado permiso",
+      "Usuarios y roles de IAM a los que se les haya otorgado permiso",
+      "El propietario de la cuenta de AWS"
+    ],
+    "correct": [
+      3
+    ],
+    "multiple": false,
+    "explanation": "Solo el propietario de la cuenta (iniciando sesión como usuario raíz) puede administrar las claves de acceso del usuario raíz de AWS."
+  },
+  {
+    "id": 650,
+    "question": "¿Qué grupo comparte la responsabilidad con AWS por la seguridad y el cumplimiento de las cuentas y recursos de AWS?",
+    "options": [
+      "Proveedores externos",
+      "Clientes",
+      "Socios revendedores",
+      "Proveedores de Internet"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "Según el modelo de responsabilidad compartida de AWS, la seguridad y el cumplimiento son una responsabilidad compartida entre AWS y sus clientes."
+  },
+  {
+    "id": 651,
+    "question": "Una empresa necesita un historial de eventos de los recursos de AWS que ha creado. ¿Qué servicio de AWS proporcionará esta información?",
+    "options": [
+      "Amazon CloudWatch",
+      "AWS CloudTrail",
+      "Amazon Aurora",
+      "Amazon EventBridge"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "AWS CloudTrail registra el historial de eventos y llamadas a la API, mostrando qué recursos se crearon, modificaron o eliminaron."
+  },
+  {
+    "id": 652,
+    "question": "Una empresa desea ejecutar bases de datos relacionales en la nube de AWS utilizando un servicio administrado que instale la base de datos y ejecute actualizaciones de software periódicas. ¿Qué servicio de AWS cumple con estos requisitos?",
+    "options": [
+      "Amazon S3",
+      "Amazon RDS",
+      "Amazon Elastic Block Store (Amazon EBS)",
+      "Amazon DynamoDB"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "Amazon RDS es un servicio administrado de bases de datos relacionales que automatiza la instalación, aplicación de parches, copias de seguridad y actualizaciones."
+  },
+  {
+    "id": 653,
+    "question": "¿Qué servicio de AWS proporciona una base de datos de grafos totalmente administrada para conjuntos de datos altamente conectados?",
+    "options": [
+      "Amazon DynamoDB",
+      "Amazon RDS",
+      "Amazon Neptune",
+      "Amazon Aurora"
+    ],
+    "correct": [
+      2
+    ],
+    "multiple": false,
+    "explanation": "Amazon Neptune es un servicio de base de datos de grafos totalmente administrado diseñado para almacenar y consultar relaciones complejas."
+  },
+  {
+    "id": 654,
+    "question": "El entorno en la nube de una empresa incluye instancias de Amazon EC2 y Application Load Balancers. La empresa desea mejorar la protección contra ataques DDoS y tener visibilidad en tiempo real de cualquier ataque DDoS. ¿Qué servicio de AWS cumple con estos requisitos?",
+    "options": [
+      "AWS Shield Standard",
+      "AWS Firewall Manager",
+      "AWS Shield Advanced",
+      "Amazon GuardDuty"
+    ],
+    "correct": [
+      2
+    ],
+    "multiple": false,
+    "explanation": "AWS Shield Advanced proporciona protección DDoS mejorada, visibilidad casi en tiempo real de los ataques y protección contra costos por picos de DDoS."
+  },
+  {
+    "id": 655,
+    "question": "Una empresa desea actualizar su aplicación de procesamiento de datos en línea implementando servicios basados en contenedores que se ejecutan durante 4 horas seguidas, sin aprovisionar ni administrar instancias de servidor. ¿Qué servicio de AWS cumple con estos requisitos?",
+    "options": [
+      "AWS Lambda",
+      "AWS Fargate",
+      "Amazon EC2",
+      "AWS Elastic Beanstalk"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "AWS Fargate ejecuta contenedores sin servidor y sin el límite de 15 minutos de AWS Lambda, eliminando la necesidad de administrar instancias EC2."
+  },
+  {
+    "id": 656,
+    "question": "¿Qué servicio de AWS permite a los usuarios crear copias de recursos en diferentes Regiones de AWS?",
+    "options": [
+      "Amazon ElastiCache",
+      "AWS CloudFormation",
+      "AWS CloudTrail",
+      "AWS Systems Manager"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "AWS CloudFormation permite desplegar la misma plantilla de infraestructura en múltiples Regiones de AWS para replicar entornos de forma consistente."
+  },
+  {
+    "id": 657,
+    "question": "¿Qué tarea es responsabilidad de AWS según el modelo de responsabilidad compartida de AWS?",
+    "options": [
+      "Aplicar parches al sistema operativo invitado en instancias de Amazon EC2.",
+      "Proporcionar monitoreo de sistemas de gestión de información de recursos humanos (HRIM).",
+      "Realizar copias de seguridad automatizadas de instancias de Amazon RDS.",
+      "Optimizar los costos de ejecución de los servicios de AWS."
+    ],
+    "correct": [
+      2
+    ],
+    "multiple": false,
+    "explanation": "En servicios administrados como Amazon RDS, AWS se encarga de ejecutar las copias de seguridad automatizadas y el mantenimiento de la infraestructura."
+  },
+  {
+    "id": 658,
+    "question": "Un usuario necesita realizar una copia de seguridad única de un volumen de Amazon Elastic Block Store (Amazon EBS) adjunto a una instancia de Amazon EC2. ¿Cuál es la forma MÁS eficiente operativamente?",
+    "options": [
+      "Adjuntar otro volumen EBS a la instancia EC2 y copiar el contenido.",
+      "Copiar el volumen EBS a un servidor fuera de AWS conectado con AWS Direct Connect.",
+      "Crear una instantánea (snapshot) de EBS del volumen.",
+      "Crear un script personalizado para copiar el contenido del archivo EBS a Amazon S3."
+    ],
+    "correct": [
+      2
+    ],
+    "multiple": false,
+    "explanation": "Crear una instantánea (snapshot) de EBS es una copia incremental nativa almacenada en Amazon S3 con mínima sobrecarga operativa."
+  },
+  {
+    "id": 659,
+    "question": "Un desarrollador sin experiencia en la nube de AWS desea utilizar tecnología de AWS para crear una aplicación web. ¿Qué servicio de AWS debe usar para comenzar?",
+    "options": [
+      "Amazon SageMaker",
+      "AWS Lambda",
+      "Amazon Lightsail",
+      "Amazon Elastic Container Service (Amazon ECS)"
+    ],
+    "correct": [
+      2
+    ],
+    "multiple": false,
+    "explanation": "Amazon Lightsail ofrece servidores privados virtuales preconfigurados con precios mensuales predecibles, ideal para principiantes en AWS."
+  },
+  {
+    "id": 660,
+    "question": "Una empresa desea administrar el acceso y los permisos para sus aplicaciones SaaS de terceros y usar un portal donde los usuarios finales puedan acceder a las cuentas y aplicaciones de AWS asignadas. ¿Qué servicio de AWS debe usar?",
+    "options": [
+      "Amazon Cognito",
+      "AWS IAM Identity Center (AWS Single Sign-On)",
+      "AWS Identity and Access Management (IAM)",
+      "AWS Directory Service for Microsoft Active Directory"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "AWS IAM Identity Center ofrece un portal unificado de inicio de sesión único (SSO) para acceder a cuentas de AWS y aplicaciones SaaS de terceros."
+  },
+  {
+    "id": 661,
+    "question": "¿Qué servicio de AWS está diseñado para usuarios que ejecutan cargas de trabajo que incluyen una base de datos NoSQL?",
+    "options": [
+      "Amazon RDS",
+      "Amazon S3",
+      "Amazon Redshift",
+      "Amazon DynamoDB"
+    ],
+    "correct": [
+      3
+    ],
+    "multiple": false,
+    "explanation": "Amazon DynamoDB es el servicio de base de datos NoSQL clave-valor y de documentos totalmente administrado de AWS."
+  },
+  {
+    "id": 662,
+    "question": "Una empresa tiene un sitio web en AWS y desea entregarlo a una audiencia mundial con tiempos de respuesta de baja latencia para usuarios globales. ¿Qué servicio de AWS cumple con estos requisitos?",
+    "options": [
+      "AWS CloudFormation",
+      "Amazon CloudFront",
+      "Amazon ElastiCache",
+      "Amazon DynamoDB"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "Amazon CloudFront es una red de entrega de contenido (CDN) que almacena contenido en caché en ubicaciones de borde globales para reducir la latencia."
+  },
+  {
+    "id": 663,
+    "question": "Una empresa desea agregar un chatbot conversacional a su sitio web. ¿Qué servicio de AWS puede usar para cumplir este requisito?",
+    "options": [
+      "Amazon Textract",
+      "Amazon Lex",
+      "AWS Glue",
+      "Amazon Rekognition"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "Amazon Lex permite crear interfaces conversacionales (chatbots) mediante voz y texto utilizando reconocimiento de voz y comprensión del lenguaje natural."
+  },
+  {
+    "id": 664,
+    "question": "¿Qué servicio o característica de AWS se puede utilizar para monitorear posibles picos de escritura en disco en un sistema que se ejecuta en Amazon EC2?",
+    "options": [
+      "AWS CloudTrail",
+      "AWS Health Dashboard",
+      "AWS Trusted Advisor",
+      "Amazon CloudWatch"
+    ],
+    "correct": [
+      3
+    ],
+    "multiple": false,
+    "explanation": "Amazon CloudWatch recopila métricas de rendimiento de EC2, incluidas operaciones de lectura/escritura en disco, y permite configurar alarmas ante picos."
+  },
+  {
+    "id": 665,
+    "question": "Una empresa tiene aplicaciones que controlan equipos de fábrica locales. ¿Qué servicio de AWS debe usar para ejecutar estas aplicaciones con la MENOR latencia?",
+    "options": [
+      "AWS Outposts",
+      "Amazon EC2",
+      "AWS Lambda",
+      "AWS Fargate"
+    ],
+    "correct": [
+      0
+    ],
+    "multiple": false,
+    "explanation": "AWS Outposts instala infraestructura nativa de AWS directamente en las instalaciones locales, ofreciendo la menor latencia para controlar equipos en sitio."
+  },
+  {
+    "id": 666,
+    "question": "¿Qué perspectiva del AWS Cloud Adoption Framework (AWS CAF) se enfoca en organizar un inventario de productos de datos en un catálogo de datos?",
+    "options": [
+      "Operaciones",
+      "Gobernanza",
+      "Negocio",
+      "Plataforma"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "La perspectiva de Gobernanza de AWS CAF abarca la gobernanza de datos, incluida la organización de productos de datos en un catálogo de datos."
+  },
+  {
+    "id": 667,
+    "question": "Una empresa ejecuta su carga de trabajo de producción en la nube de AWS y necesita elegir uno de los planes de AWS Support. ¿Cuál de los planes cumple con estos requisitos al MENOR costo?",
+    "options": [
+      "Developer",
+      "Enterprise On-Ramp",
+      "Enterprise",
+      "Business"
+    ],
+    "correct": [
+      0
+    ],
+    "multiple": false,
+    "explanation": "Entre las opciones listadas, AWS Developer Support es el plan de soporte de pago de menor costo."
+  },
+  {
+    "id": 668,
+    "question": "¿Cuál es el caso de uso principal de Amazon GuardDuty?",
+    "options": [
+      "Prevención de ataques DDoS",
+      "Protección contra ataques de inyección SQL",
+      "Monitoreo automático de amenazas en cargas de trabajo de AWS",
+      "Aprovisionamiento automático de recursos de AWS"
+    ],
+    "correct": [
+      2
+    ],
+    "multiple": false,
+    "explanation": "Amazon GuardDuty proporciona detección inteligente y monitoreo continuo de amenazas para cuentas, cargas de trabajo y datos en AWS."
+  },
+  {
+    "id": 669,
+    "question": "¿Qué componente de VPC puede usar una empresa para configurar un firewall virtual a nivel de instancia de Amazon EC2?",
+    "options": [
+      "ACL de red (Network ACL)",
+      "Grupo de seguridad (Security group)",
+      "Tabla de rutas (Route table)",
+      "NAT gateway"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "Los grupos de seguridad funcionan como firewalls virtuales con estado que controlan el tráfico entrante y saliente a nivel de instancia EC2."
+  },
+  {
+    "id": 670,
+    "question": "Un desarrollador necesita interactuar con AWS utilizando la AWS CLI. ¿Qué característica de seguridad o servicio de AWS debe aprovisionarse en la cuenta del desarrollador para cumplir este requisito?",
+    "options": [
+      "Nombre de usuario y contraseña",
+      "AWS Systems Manager",
+      "Acceso con contraseña raíz (root)",
+      "Clave de acceso de AWS (AWS access key)"
+    ],
+    "correct": [
+      3
+    ],
+    "multiple": false,
+    "explanation": "Para autenticarse de forma programática mediante la AWS CLI se requiere una clave de acceso de AWS (Access Key ID y Secret Access Key)."
+  },
+  {
+    "id": 671,
+    "question": "Una empresa de entrega de alimentos necesita bloquear el acceso a su sitio web a usuarios de ciertos países. ¿Qué servicio de AWS debe utilizar?",
+    "options": [
+      "AWS WAF",
+      "AWS Control Tower",
+      "Amazon Fraud Detector",
+      "Amazon Pinpoint"
+    ],
+    "correct": [
+      0
+    ],
+    "multiple": false,
+    "explanation": "AWS WAF permite configurar reglas de coincidencia geográfica para bloquear solicitudes HTTP/HTTPS provenientes de países específicos."
+  },
+  {
+    "id": 672,
+    "question": "Una empresa necesita usar Amazon S3 para almacenar archivos de audio de 5 megabytes cada uno. Rara vez accederá a ellos, pero debe poder recuperarlos de inmediato. ¿Qué clase de almacenamiento de S3 cumplirá estos requisitos de manera MÁS rentable?",
+    "options": [
+      "S3 Standard",
+      "S3 Standard-Infrequent Access (S3 Standard-IA)",
+      "S3 Glacier Flexible Retrieval",
+      "S3 Glacier Deep Archive"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "S3 Standard-IA ofrece un menor costo de almacenamiento que S3 Standard para datos de acceso poco frecuente que requieren recuperación inmediata."
+  },
+  {
+    "id": 673,
+    "question": "Una empresa desea configurar una conexión de red segura desde sus instalaciones locales hacia la nube de AWS en el plazo de 1 semana. ¿Qué solución cumplirá estos requisitos?",
+    "options": [
+      "AWS Direct Connect",
+      "Amazon VPC",
+      "AWS Site-to-Site VPN",
+      "Ubicación de borde (Edge location)"
+    ],
+    "correct": [
+      2
+    ],
+    "multiple": false,
+    "explanation": "AWS Site-to-Site VPN se puede configurar rápidamente sobre Internet con cifrado IPsec en cuestión de horas o días, a diferencia de Direct Connect que toma semanas o meses."
+  },
+  {
+    "id": 674,
+    "question": "¿Qué es responsabilidad del cliente según el modelo de responsabilidad compartida de AWS al usar AWS Lambda?",
+    "options": [
+      "Mantenimiento del hardware subyacente de Lambda.",
+      "Mantenimiento de la infraestructura de red de Lambda.",
+      "El código y las bibliotecas que se ejecutan en las funciones de Lambda.",
+      "El software del servidor de Lambda."
+    ],
+    "correct": [
+      2
+    ],
+    "multiple": false,
+    "explanation": "En AWS Lambda, el cliente es responsable del código de sus funciones, las bibliotecas que incluye y los permisos de IAM asociados."
+  },
+  {
+    "id": 675,
+    "question": "¿Qué tareas son responsabilidad de AWS según el modelo de responsabilidad compartida de AWS? (Seleccione dos).",
+    "options": [
+      "Configurar AWS Identity and Access Management (IAM).",
+      "Configurar grupos de seguridad en instancias de Amazon EC2.",
+      "Asegurar el acceso a las instalaciones físicas de AWS.",
+      "Aplicar parches a las aplicaciones que se ejecutan en instancias de Amazon EC2.",
+      "Realizar la aplicación de parches y el mantenimiento de la infraestructura."
+    ],
+    "correct": [
+      2,
+      4
+    ],
+    "multiple": true,
+    "explanation": "AWS es responsable de la seguridad física de sus centros de datos y del mantenimiento y aplicación de parches de la infraestructura subyacente."
+  },
+  {
+    "id": 676,
+    "question": "El oficial de cumplimiento de una empresa desea revisar los informes de Service Organization Control (SOC) de AWS. ¿Qué servicio o característica de AWS debe usar?",
+    "options": [
+      "AWS Artifact",
+      "AWS Concierge Support",
+      "AWS Support",
+      "AWS Trusted Advisor"
+    ],
+    "correct": [
+      0
+    ],
+    "multiple": false,
+    "explanation": "AWS Artifact proporciona acceso bajo demanda a los informes de cumplimiento de AWS, incluidos los informes SOC, PCI e ISO."
+  },
+  {
+    "id": 677,
+    "question": "Una empresa tiene el requisito de cumplimiento de registrar y evaluar los cambios de configuración, así como realizar acciones de corrección en los recursos de AWS. ¿Qué servicio de AWS debe usar?",
+    "options": [
+      "AWS Config",
+      "AWS Secrets Manager",
+      "AWS CloudTrail",
+      "AWS Trusted Advisor"
+    ],
+    "correct": [
+      0
+    ],
+    "multiple": false,
+    "explanation": "AWS Config registra continuamente las configuraciones de los recursos, evalúa el cumplimiento frente a reglas y puede ejecutar acciones de corrección automáticas."
+  },
+  {
+    "id": 678,
+    "question": "Una empresa planea realizar una migración única de un gran conjunto de datos con millones de archivos desde su centro de datos local hacia la nube de AWS. ¿Qué servicio de AWS debe usar?",
+    "options": [
+      "AWS Database Migration Service (AWS DMS)",
+      "AWS DataSync",
+      "AWS Migration Hub",
+      "AWS Application Migration Service"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "AWS DataSync acelera y automatiza la transferencia segura de grandes volúmenes de archivos entre almacenamiento local y servicios de almacenamiento de AWS."
+  },
+  {
+    "id": 679,
+    "question": "¿Qué servicios o características de red de AWS permiten la notación de bloques CIDR al proporcionar un rango de direcciones IP? (Seleccione dos).",
+    "options": [
+      "Grupos de seguridad (Security groups)",
+      "Amazon Machine Image (AMI)",
+      "Lista de control de acceso a la red (Network ACL)",
+      "AWS Budgets",
+      "Amazon Elastic Block Store (Amazon EBS)"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "multiple": true,
+    "explanation": "Tanto los grupos de seguridad como las Network ACLs utilizan notación CIDR para especificar rangos de direcciones IP en sus reglas de tráfico."
+  },
+  {
+    "id": 680,
+    "question": "Una empresa desea desarrollar una aplicación de accesibilidad que convierta texto en voz audible. ¿Qué servicio de AWS cumple con este requisito?",
+    "options": [
+      "Amazon MQ",
+      "Amazon Polly",
+      "Amazon Neptune",
+      "Amazon Timestream"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "Amazon Polly es un servicio de texto a voz (TTS) que convierte texto en habla realista en múltiples idiomas."
+  },
+  {
+    "id": 681,
+    "question": "Una empresa necesita configurar conectividad de red dedicada entre su centro de datos local y la nube de AWS sin utilizar el Internet público. ¿Qué servicio o característica de AWS cumple con estos requisitos?",
+    "options": [
+      "AWS Transit Gateway",
+      "AWS VPN",
+      "Amazon CloudFront",
+      "AWS Direct Connect"
+    ],
+    "correct": [
+      3
+    ],
+    "multiple": false,
+    "explanation": "AWS Direct Connect proporciona una conexión de red física privada y dedicada entre el centro de datos local y AWS sin pasar por Internet público."
+  },
+  {
+    "id": 682,
+    "question": "Una empresa necesita usar paneles y gráficos para analizar información de los datos empresariales. ¿Qué servicio de AWS proporcionará los paneles y gráficos?",
+    "options": [
+      "Amazon Macie",
+      "Amazon Aurora",
+      "Amazon QuickSight",
+      "AWS CloudTrail"
+    ],
+    "correct": [
+      2
+    ],
+    "multiple": false,
+    "explanation": "Amazon QuickSight es un servicio de inteligencia empresarial (BI) sin servidor para crear paneles y visualizaciones interactivas."
+  },
+  {
+    "id": 683,
+    "question": "Una empresa desea migrar su infraestructura local a la nube de AWS. ¿Qué ventaja de la computación en la nube ayudará a la empresa a reducir los costos iniciales?",
+    "options": [
+      "Expandirse globalmente en minutos",
+      "Aumentar la velocidad y la agilidad",
+      "Beneficiarse de economías de escala masivas",
+      "Cambiar gastos fijos por gastos variables"
+    ],
+    "correct": [
+      3
+    ],
+    "multiple": false,
+    "explanation": "Cambiar gastos fijos (CapEx) por gastos variables (OpEx) elimina la necesidad de grandes inversiones iniciales en hardware y centros de datos."
+  },
+  {
+    "id": 684,
+    "question": "Una empresa diseña cargas de trabajo en la nube de AWS y desea que realicen su función prevista de manera correcta y consistente durante todo su ciclo de vida. ¿Qué pilar del AWS Well-Architected Framework representa este objetivo?",
+    "options": [
+      "Excelencia operativa",
+      "Seguridad",
+      "Fiabilidad",
+      "Eficiencia del rendimiento"
+    ],
+    "correct": [
+      2
+    ],
+    "multiple": false,
+    "explanation": "El pilar de Fiabilidad abarca la capacidad de una carga de trabajo para realizar su función prevista de manera correcta y consistente cuando se espera."
+  },
+  {
+    "id": 685,
+    "question": "¿Qué servicio de AWS se utiliza para proporcionar temporalmente credenciales de seguridad federadas para acceder a recursos de AWS?",
+    "options": [
+      "Amazon GuardDuty",
+      "AWS Security Token Service (AWS STS)",
+      "AWS Secrets Manager",
+      "AWS Certificate Manager"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "AWS STS emite credenciales de seguridad temporales y con privilegios limitados para usuarios federados o roles de IAM."
+  },
+  {
+    "id": 686,
+    "question": "¿Cuál es un beneficio de usar un balanceador de carga de Elastic Load Balancing (ELB) con aplicaciones que se ejecutan en la nube de AWS?",
+    "options": [
+      "Un ELB escalará automáticamente los recursos para satisfacer las necesidades de capacidad.",
+      "Un ELB puede equilibrar el tráfico entre múltiples recursos de cómputo.",
+      "Un ELB puede abarcar múltiples Regiones de AWS.",
+      "Un ELB puede equilibrar el tráfico entre múltiples Internet gateways."
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "Elastic Load Balancing distribuye automáticamente el tráfico entrante entre múltiples destinos de cómputo saludables (como instancias EC2 o contenedores)."
+  },
+  {
+    "id": 687,
+    "question": "Una empresa necesita convertir archivos de video y audio a un formato que se pueda reproducir en teléfonos inteligentes. ¿Qué servicio de AWS cumple con este requisito?",
+    "options": [
+      "Amazon Comprehend",
+      "Amazon Rekognition",
+      "Amazon Elastic Transcoder",
+      "Amazon Polly"
+    ],
+    "correct": [
+      2
+    ],
+    "multiple": false,
+    "explanation": "Amazon Elastic Transcoder es un servicio de transcodificación multimedia en la nube que convierte audio y video a formatos compatibles con teléfonos inteligentes, tabletas y navegadores."
+  },
+  {
+    "id": 688,
+    "question": "Una empresa desea almacenar de forma segura credenciales de bases de datos de Amazon RDS y rotar automáticamente las contraseñas de usuario periódicamente. ¿Qué servicio o capacidad de AWS cumple con estos requisitos?",
+    "options": [
+      "Amazon S3",
+      "AWS Systems Manager Parameter Store",
+      "AWS Secrets Manager",
+      "AWS CloudTrail"
+    ],
+    "correct": [
+      2
+    ],
+    "multiple": false,
+    "explanation": "AWS Secrets Manager almacena de forma cifrada las credenciales de RDS y ofrece rotación automática integrada de contraseñas."
+  },
+  {
+    "id": 689,
+    "question": "Una empresa necesita tener la capacidad de configurar infraestructura para nuevas aplicaciones en minutos. ¿Qué ventaja de la computación en la nube le ayudará a cumplir este requisito?",
+    "options": [
+      "Cambiar gastos fijos por gastos variables",
+      "Expandirse globalmente en minutos",
+      "Aumentar la velocidad y la agilidad",
+      "Dejar de adivinar la capacidad"
+    ],
+    "correct": [
+      2
+    ],
+    "multiple": false,
+    "explanation": "Aumentar la velocidad y la agilidad permite aprovisionar nuevos recursos de TI en minutos en lugar de semanas, acelerando el desarrollo."
+  },
+  {
+    "id": 690,
+    "question": "Una empresa necesita un sistema de archivos NFS administrado que pueda utilizar con sus recursos de cómputo de AWS. ¿Qué servicio o característica de AWS cumple con estos requisitos?",
+    "options": [
+      "Amazon Elastic Block Store (Amazon EBS)",
+      "AWS Storage Gateway Tape Gateway",
+      "Amazon S3 Glacier Flexible Retrieval",
+      "Amazon Elastic File System (Amazon EFS)"
+    ],
+    "correct": [
+      3
+    ],
+    "multiple": false,
+    "explanation": "Amazon EFS proporciona un sistema de archivos NFS elástico y totalmente administrado que puede montarse simultáneamente en múltiples instancias EC2."
+  },
+  {
+    "id": 691,
+    "question": "Una empresa planea migrar a la nube de AWS y desea recopilar información sobre su centro de datos local. ¿Qué servicio de AWS debe usar?",
+    "options": [
+      "AWS Application Discovery Service",
+      "AWS DataSync",
+      "AWS Storage Gateway",
+      "AWS Database Migration Service (AWS DMS)"
+    ],
+    "correct": [
+      0
+    ],
+    "multiple": false,
+    "explanation": "AWS Application Discovery Service recopila datos de configuración, rendimiento y dependencias de servidores locales para planificar la migración a AWS."
+  },
+  {
+    "id": 692,
+    "question": "¿Qué tareas son responsabilidad del cliente según el modelo de responsabilidad compartida de AWS? (Seleccione dos).",
+    "options": [
+      "Asegurar la capa de virtualización.",
+      "Cifrar los datos y mantener la integridad de los datos.",
+      "Aplicar parches al sistema operativo de Amazon RDS.",
+      "Mantener los controles de gestión de identidades y accesos (IAM).",
+      "Asegurar las Zonas de Disponibilidad."
+    ],
+    "correct": [
+      1,
+      3
+    ],
+    "multiple": true,
+    "explanation": "El cliente es responsable de la seguridad 'en' la nube, incluido el cifrado e integridad de sus datos y la gestión de controles de IAM."
+  },
+  {
+    "id": 693,
+    "question": "Una empresa minorista en línea desea migrar su carga de trabajo local a AWS y necesita manejar automáticamente un aumento estacional de la carga de trabajo de manera rentable. ¿Qué características de la nube de AWS le ayudarán? (Seleccione dos).",
+    "options": [
+      "Implementación de cargas de trabajo entre Regiones",
+      "Precios de pago por uso (Pay-as-you-go)",
+      "Capacidades de auditoría integradas de AWS CloudTrail",
+      "Políticas de Auto Scaling",
+      "Registro centralizado"
+    ],
+    "correct": [
+      1,
+      3
+    ],
+    "multiple": true,
+    "explanation": "Las políticas de Auto Scaling escalan los recursos automáticamente en picos estacionales y el modelo de pago por uso evita pagar por capacidad ociosa."
+  },
+  {
+    "id": 694,
+    "question": "Un desarrollador necesita utilizar una plantilla estandarizada para crear copias de la arquitectura de AWS de una empresa para los entornos de desarrollo, prueba y producción. ¿Qué servicio de AWS debe usar?",
+    "options": [
+      "AWS Cloud Map",
+      "AWS CloudFormation",
+      "Amazon CloudFront",
+      "AWS CloudTrail"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "AWS CloudFormation permite usar plantillas estandarizadas (YAML o JSON) para desplegar copias idénticas de una arquitectura en múltiples entornos."
+  },
+  {
+    "id": 695,
+    "question": "¿Qué servicio de AWS puede crear una conexión de red privada desde las instalaciones locales hacia la nube de AWS?",
+    "options": [
+      "AWS Config",
+      "Virtual Private Cloud (Amazon VPC)",
+      "AWS Direct Connect",
+      "Amazon Route 53"
+    ],
+    "correct": [
+      2
+    ],
+    "multiple": false,
+    "explanation": "AWS Direct Connect establece una conexión de red física privada y dedicada entre las instalaciones locales y la nube de AWS."
+  },
+  {
+    "id": 696,
+    "question": "Según el modelo de responsabilidad compartida de AWS, ¿cuál de las siguientes es responsabilidad del cliente?",
+    "options": [
+      "Destruir los discos duros antes de que salgan de un centro de datos.",
+      "Evitar que los clientes capturen paquetes o recopilen tráfico a nivel de hipervisor.",
+      "Aplicar al sistema operativo invitado los últimos parches de seguridad.",
+      "Mantener los sistemas de seguridad que brindan monitoreo físico de los centros de datos."
+    ],
+    "correct": [
+      2
+    ],
+    "multiple": false,
+    "explanation": "El cliente es responsable de aplicar parches de seguridad al sistema operativo invitado de sus instancias EC2, mientras que AWS protege la infraestructura física y el hipervisor."
+  },
+  {
+    "id": 697,
+    "question": "¿Qué servicio de AWS utiliza la conversión de voz a texto para ayudar a los usuarios a crear notas de reuniones?",
+    "options": [
+      "Amazon Polly",
+      "Amazon Textract",
+      "Amazon Rekognition",
+      "Amazon Transcribe"
+    ],
+    "correct": [
+      3
+    ],
+    "multiple": false,
+    "explanation": "Amazon Transcribe convierte automáticamente el habla en texto mediante aprendizaje automático, ideal para transcribir y crear notas de reuniones."
+  },
+  {
+    "id": 698,
+    "question": "¿Qué servicio o herramienta de AWS proporciona a los usuarios una interfaz gráfica que pueden usar para administrar los servicios de AWS?",
+    "options": [
+      "AWS Copilot",
+      "AWS CLI",
+      "AWS Management Console",
+      "Kits de desarrollo de software (SDK) de AWS"
+    ],
+    "correct": [
+      2
+    ],
+    "multiple": false,
+    "explanation": "AWS Management Console es la interfaz gráfica web que permite administrar y configurar los servicios de AWS de forma visual."
+  },
+  {
+    "id": 699,
+    "question": "Una empresa tiene una carga de trabajo que se ejecutará continuamente durante 1 año y no puede tolerar interrupciones del servicio. ¿Qué opción de compra de Amazon EC2 será la MÁS rentable?",
+    "options": [
+      "Instancias Reservadas con pago total por adelantado (All Upfront)",
+      "Instancias Reservadas con pago parcial por adelantado (Partial Upfront)",
+      "Instancias Dedicadas",
+      "Instancias Bajo Demanda (On-Demand)"
+    ],
+    "correct": [
+      0
+    ],
+    "multiple": false,
+    "explanation": "Las Instancias Reservadas All Upfront ofrecen el mayor descuento disponible para un compromiso de 1 año en cargas continuas sin interrupciones."
+  },
+  {
+    "id": 700,
+    "question": "Una empresa migró sus sistemas a la nube de AWS, ajustó su tamaño y una revisión de seguridad no reveló problemas. Debe asegurarse de que futuros cambios y crecimiento no comprometan esta infraestructura optimizada. ¿Qué servicio de AWS debe usar para informar sobre la optimización y seguridad continuas?",
+    "options": [
+      "AWS Trusted Advisor",
+      "AWS Health Dashboard",
+      "Amazon Connect",
+      "AWS Systems Manager"
+    ],
+    "correct": [
+      0
+    ],
+    "multiple": false,
+    "explanation": "AWS Trusted Advisor inspecciona continuamente el entorno de AWS y ofrece recomendaciones en tiempo real sobre optimización de costos, seguridad, rendimiento y tolerancia a fallos."
+  },
+  {
+    "id": 701,
+    "question": "¿Qué servicio de AWS se integra con otros servicios de AWS para proporcionar la capacidad de cifrar datos en reposo?",
+    "options": [
+      "AWS Key Management Service (AWS KMS)",
+      "AWS Certificate Manager (ACM)",
+      "AWS Identity and Access Management (IAM)",
+      "AWS Security Hub"
+    ],
+    "correct": [
+      0
+    ],
+    "multiple": false,
+    "explanation": "AWS KMS crea y controla las claves criptográficas y se integra de forma nativa con la mayoría de los servicios de AWS para cifrar datos en reposo."
+  },
+  {
+    "id": 702,
+    "question": "Una empresa desea realizar un seguimiento del costo y uso mensual de todas las instancias de Amazon EC2 en un entorno específico de AWS. ¿Qué servicio o herramienta de AWS cumple con estos requisitos?",
+    "options": [
+      "AWS Cost Anomaly Detection",
+      "AWS Budgets",
+      "AWS Compute Optimizer",
+      "AWS Trusted Advisor"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "AWS Budgets permite crear presupuestos personalizados filtrados por servicio (como EC2) o entorno para rastrear costos y uso mensuales y recibir alertas."
+  },
+  {
+    "id": 703,
+    "question": "Una empresa desea la capacidad de adquirir recursos automáticamente según sea necesario y liberarlos cuando ya no sean necesarios. ¿Qué concepto de la nube describe esta funcionalidad?",
+    "options": [
+      "Disponibilidad",
+      "Elasticidad",
+      "Durabilidad",
+      "Fiabilidad"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "La elasticidad es la capacidad de aprovisionar y liberar recursos de forma dinámica según la demanda real."
+  },
+  {
+    "id": 704,
+    "question": "Una empresa desea una opción rentable para ejecutar sus aplicaciones en una instancia de Amazon EC2 durante períodos cortos y las aplicaciones pueden interrumpirse. ¿Qué tipo de instancia EC2 cumple con estos requisitos?",
+    "options": [
+      "Instancias Spot",
+      "Instancias Bajo Demanda (On-Demand)",
+      "Instancias Reservadas",
+      "Instancias Dedicadas"
+    ],
+    "correct": [
+      0
+    ],
+    "multiple": false,
+    "explanation": "Las instancias Spot ofrecen el mayor ahorro (hasta 90%) para cargas de trabajo cortas y tolerantes a interrupciones."
+  },
+  {
+    "id": 705,
+    "question": "Una empresa tiene un plan AWS Business Support y necesita obtener acceso al equipo de respuesta ante DDoS de AWS (DRT) para ayudar a mitigar eventos DDoS. ¿Qué servicio o recurso de AWS debe utilizar?",
+    "options": [
+      "AWS Shield Standard",
+      "AWS Enterprise Support",
+      "AWS WAF",
+      "AWS Shield Advanced"
+    ],
+    "correct": [
+      3
+    ],
+    "multiple": false,
+    "explanation": "AWS Shield Advanced proporciona acceso 24/7 al AWS Shield Response Team / DDoS Response Team (DRT) para mitigar ataques DDoS."
+  },
+  {
+    "id": 706,
+    "question": "¿Qué servicio o herramienta de AWS proporciona una visualización de los patrones históricos de gasto en AWS y proyecciones de costos futuros?",
+    "options": [
+      "AWS Cost and Usage Report",
+      "AWS Budgets",
+      "Cost Explorer",
+      "Amazon CloudWatch"
+    ],
+    "correct": [
+      2
+    ],
+    "multiple": false,
+    "explanation": "AWS Cost Explorer ofrece gráficos interactivos para visualizar patrones históricos de gasto y pronosticar costos futuros de AWS."
+  },
+  {
+    "id": 707,
+    "question": "Una empresa está migrando a la nube de AWS en lugar de ejecutar su infraestructura en las instalaciones. ¿Cuáles de las siguientes son ventajas de esta migración? (Seleccione dos).",
+    "options": [
+      "Eliminación de la necesidad de realizar auditorías de seguridad",
+      "Mayor alcance global y agilidad",
+      "Capacidad de implementar globalmente en minutos",
+      "Eliminación del costo de los miembros del personal de TI",
+      "Redundancia predeterminada para todos los servicios de cómputo"
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "multiple": true,
+    "explanation": "Migrar a AWS aporta mayor alcance global, agilidad y la capacidad de desplegar aplicaciones en todo el mundo en cuestión de minutos."
+  },
+  {
+    "id": 708,
+    "question": "¿Qué servicio de AWS utiliza ubicaciones de borde (edge locations) para almacenar contenido en caché?",
+    "options": [
+      "Amazon Kinesis",
+      "Amazon Simple Queue Service (Amazon SQS)",
+      "Amazon CloudFront",
+      "Amazon Route 53"
+    ],
+    "correct": [
+      2
+    ],
+    "multiple": false,
+    "explanation": "Amazon CloudFront es la CDN de AWS que almacena contenido estático y dinámico en caché en ubicaciones de borde para ofrecer baja latencia."
+  },
+  {
+    "id": 709,
+    "question": "Una empresa desea acceder de forma segura a un bucket de Amazon S3 desde una instancia de Amazon EC2 sin acceder a Internet. ¿Qué debe utilizar la empresa para lograr este objetivo?",
+    "options": [
+      "Conexión VPN",
+      "Internet gateway",
+      "VPC endpoint",
+      "NAT gateway"
+    ],
+    "correct": [
+      2
+    ],
+    "multiple": false,
+    "explanation": "Un VPC endpoint (específicamente un Gateway Endpoint para S3) permite conectar la VPC directamente a Amazon S3 de forma privada sin pasar por Internet."
+  },
+  {
+    "id": 710,
+    "question": "Una empresa desea un servicio de AWS que pueda automatizar la implementación de software en instancias de Amazon EC2 e instancias locales. ¿Qué servicio de AWS cumple con este requisito?",
+    "options": [
+      "AWS CodeCommit",
+      "AWS CodeBuild",
+      "AWS CodeDeploy",
+      "AWS CodePipeline"
+    ],
+    "correct": [
+      2
+    ],
+    "multiple": false,
+    "explanation": "AWS CodeDeploy automatiza el despliegue de aplicaciones tanto en instancias Amazon EC2 como en servidores locales, Lambda y ECS."
+  },
+  {
+    "id": 711,
+    "question": "¿Qué servicios de AWS son sin servidor (serverless)? (Seleccione dos).",
+    "options": [
+      "AWS Fargate",
+      "Amazon Managed Streaming for Apache Kafka",
+      "Amazon EMR",
+      "Amazon S3",
+      "Amazon EC2"
+    ],
+    "correct": [
+      0,
+      3
+    ],
+    "multiple": true,
+    "explanation": "AWS Fargate (cómputo sin servidor para contenedores) y Amazon S3 (almacenamiento de objetos sin servidor) no requieren aprovisionar ni administrar servidores."
+  },
+  {
+    "id": 712,
+    "question": "Una empresa desea mejorar continuamente los procesos y procedimientos para aportar valor al negocio. ¿Qué pilar del AWS Well-Architected Framework representa este objetivo?",
+    "options": [
+      "Eficiencia del rendimiento",
+      "Excelencia operativa",
+      "Fiabilidad",
+      "Sostenibilidad"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "El pilar de Excelencia operativa se enfoca en ejecutar y monitorear sistemas para entregar valor comercial y mejorar continuamente los procesos y procedimientos."
+  },
+  {
+    "id": 713,
+    "question": "¿Cuál de las siguientes es una responsabilidad del cliente según el modelo de responsabilidad compartida de AWS?",
+    "options": [
+      "Aplicar parches de seguridad a los dispositivos de infraestructura de Amazon S3.",
+      "Proporcionar seguridad física para los centros de datos de AWS.",
+      "Instalar actualizaciones del sistema operativo en Lambda@Edge.",
+      "Implementar la autenticación multifactor (MFA) para las cuentas de usuario de IAM."
+    ],
+    "correct": [
+      3
+    ],
+    "multiple": false,
+    "explanation": "El cliente es responsable de gestionar las identidades y habilitar controles de seguridad como MFA para sus usuarios de IAM."
+  },
+  {
+    "id": 714,
+    "question": "¿Qué servicio de AWS debe usar una empresa para organizar, caracterizar y buscar grandes cantidades de imágenes?",
+    "options": [
+      "Amazon Transcribe",
+      "Amazon Rekognition",
+      "Amazon Aurora",
+      "Amazon QuickSight"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "Amazon Rekognition utiliza aprendizaje profundo para analizar, etiquetar, organizar y buscar objetos, personas y escenas en grandes bibliotecas de imágenes."
+  },
+  {
+    "id": 715,
+    "question": "¿Qué servicio de AWS está siempre disponible de forma gratuita para los usuarios?",
+    "options": [
+      "Amazon Athena",
+      "AWS Identity and Access Management (IAM)",
+      "AWS Secrets Manager",
+      "Amazon ElastiCache"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "AWS IAM es un servicio gratuito disponible para todos los clientes de AWS sin cargos adicionales."
+  },
+  {
+    "id": 716,
+    "question": "Una empresa necesita ejecutar algunas cargas de trabajo en las instalaciones por normativas y otras en la nube de AWS, utilizando las mismas llamadas a la API para ambos entornos. ¿Qué servicio o característica de AWS debe usar?",
+    "options": [
+      "Hosts Dedicados",
+      "AWS Outposts",
+      "Zonas de Disponibilidad",
+      "AWS Wavelength"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "AWS Outposts extiende la infraestructura, servicios y APIs nativas de AWS directamente al centro de datos local del cliente."
+  },
+  {
+    "id": 717,
+    "question": "¿Cuál es el caso de uso recomendado para las instancias Bajo Demanda (On-Demand) de Amazon EC2?",
+    "options": [
+      "Una carga de trabajo de estado estable que requiere una configuración específica de EC2 durante un largo período",
+      "Una carga de trabajo que puede interrumpirse para un proyecto que requiere el menor costo posible",
+      "Una carga de trabajo impredecible que no requiere un compromiso a largo plazo",
+      "Una carga de trabajo que se espera que se ejecute durante más de 1 año"
+    ],
+    "correct": [
+      2
+    ],
+    "multiple": false,
+    "explanation": "Las instancias On-Demand son ideales para cargas de trabajo a corto plazo, con picos o impredecibles que no requieren compromisos a largo plazo."
+  },
+  {
+    "id": 718,
+    "question": "Una empresa desea utilizar una solución de red de AWS que pueda actuar como una puerta de enlace centralizada entre múltiples VPCs y redes locales. ¿Qué servicio o característica de AWS cumple con este requisito?",
+    "options": [
+      "Gateway VPC endpoint",
+      "AWS Direct Connect",
+      "AWS Transit Gateway",
+      "AWS PrivateLink"
+    ],
+    "correct": [
+      2
+    ],
+    "multiple": false,
+    "explanation": "AWS Transit Gateway actúa como un concentrador central que interconecta múltiples VPCs y redes locales mediante una topología hub-and-spoke."
+  },
+  {
+    "id": 719,
+    "question": "Un administrador observó que ayer se eliminaron varios recursos de AWS. ¿Qué servicio de AWS ayudará a identificar la causa y determinar qué usuario eliminó los recursos?",
+    "options": [
+      "AWS CloudTrail",
+      "Amazon Inspector",
+      "Amazon GuardDuty",
+      "AWS Trusted Advisor"
+    ],
+    "correct": [
+      0
+    ],
+    "multiple": false,
+    "explanation": "AWS CloudTrail registra todas las llamadas a la API en la cuenta de AWS, permitiendo rastrear qué usuario eliminó cada recurso y cuándo ocurrió."
+  },
+  {
+    "id": 720,
+    "question": "Para ayudar a las empresas con el cumplimiento del Estándar de Seguridad de Datos de la Industria de Tarjetas de Pago (PCI DSS) en la nube, AWS proporciona:",
+    "options": [
+      "inspecciones físicas de centros de datos con cita previa.",
+      "certificaciones de cumplimiento PCI requeridas para cualquier aplicación que se ejecute en AWS.",
+      "un informe de Atestación de Cumplimiento (AOC) de AWS para servicios específicos de AWS.",
+      "servicios profesionales de cumplimiento PCI."
+    ],
+    "correct": [
+      2
+    ],
+    "multiple": false,
+    "explanation": "AWS proporciona un informe de Atestación de Cumplimiento (AOC) emitido por un auditor independiente (QSA) que valida el cumplimiento PCI DSS de los servicios de AWS."
+  },
+  {
+    "id": 721,
+    "question": "¿En qué situación debe una empresa crear un usuario de IAM en lugar de un rol de IAM?",
+    "options": [
+      "Cuando una aplicación que se ejecuta en instancias de Amazon EC2 requiere acceso a otros servicios de AWS",
+      "Cuando la empresa crea credenciales de acceso de AWS para personas individuales",
+      "Cuando la empresa crea una aplicación en un teléfono móvil que realiza solicitudes a AWS",
+      "Cuando la empresa necesita agregar usuarios a grupos de IAM",
+      "Cuando los usuarios se autentican en la red corporativa y desean usar AWS sin iniciar sesión por segunda vez"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "Los usuarios de IAM se crean para personas individuales que necesitan acceso persistente a AWS, mientras que los roles se usan para acceso temporal de aplicaciones, servicios o usuarios federados."
+  },
+  {
+    "id": 722,
+    "question": "Una empresa aloja una aplicación web en múltiples instancias de Amazon EC2 y desea distribuir su tráfico entre ellas proporcionando un único punto de contacto a los clientes web. ¿Qué servicio de AWS puede hacer esto?",
+    "options": [
+      "VPC endpoints",
+      "Application Load Balancer",
+      "NAT gateway",
+      "Internet gateway"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "Application Load Balancer proporciona un único punto de contacto (DNS) y distribuye el tráfico HTTP/HTTPS entre múltiples instancias EC2 saludables."
+  },
+  {
+    "id": 723,
+    "question": "¿Cuál es el volumen total de datos que se puede almacenar en Amazon S3?",
+    "options": [
+      "10 PB",
+      "50 PB",
+      "100 PB",
+      "Prácticamente ilimitado (Virtually unlimited)"
+    ],
+    "correct": [
+      3
+    ],
+    "multiple": false,
+    "explanation": "Amazon S3 ofrece una capacidad de almacenamiento prácticamente ilimitada; aunque cada objeto tiene un límite de 5 TB, no hay límite en la cantidad total de objetos."
+  },
+  {
+    "id": 724,
+    "question": "¿Qué principio de diseño está relacionado con el pilar de Fiabilidad según el AWS Well-Architected Framework?",
+    "options": [
+      "Probar los procedimientos de recuperación",
+      "Experimentar con más frecuencia",
+      "Expandirse globalmente en minutos",
+      "Analizar y atribuir el gasto"
+    ],
+    "correct": [
+      0
+    ],
+    "multiple": false,
+    "explanation": "Probar los procedimientos de recuperación es un principio de diseño fundamental del pilar de Fiabilidad para validar que los sistemas se recuperan ante fallos."
+  },
+  {
+    "id": 725,
+    "question": "Una empresa almacena datos en un bucket de Amazon S3. ¿Qué tarea es responsabilidad de AWS?",
+    "options": [
+      "Configurar una política de ciclo de vida de S3.",
+      "Activar S3 Versioning.",
+      "Configurar políticas de bucket de S3.",
+      "Proteger la infraestructura que respalda el almacenamiento de S3."
+    ],
+    "correct": [
+      3
+    ],
+    "multiple": false,
+    "explanation": "AWS es responsable de proteger la infraestructura subyacente de Amazon S3, mientras que el cliente configura políticas de bucket, versionado y ciclo de vida."
+  },
+  {
+    "id": 726,
+    "question": "Una empresa desea transferir un servidor virtual Windows Server 2022 desde su centro de datos a AWS y convertirlo automáticamente para ejecutarse directamente en la infraestructura de AWS. ¿Qué servicio de AWS cumple con estos requisitos?",
+    "options": [
+      "AWS DataSync",
+      "AWS Database Migration Service (AWS DMS)",
+      "AWS Application Discovery Service",
+      "AWS Application Migration Service"
+    ],
+    "correct": [
+      3
+    ],
+    "multiple": false,
+    "explanation": "AWS Application Migration Service (MGN) replica servidores físicos o virtuales y los convierte automáticamente para ejecutarse de forma nativa en AWS."
+  },
+  {
+    "id": 727,
+    "question": "¿Qué servicio de AWS es un servicio de base de datos NoSQL totalmente administrado?",
+    "options": [
+      "Amazon RDS",
+      "Amazon Redshift",
+      "Amazon DynamoDB",
+      "Amazon Aurora"
+    ],
+    "correct": [
+      2
+    ],
+    "multiple": false,
+    "explanation": "Amazon DynamoDB es el servicio de base de datos NoSQL clave-valor y de documentos totalmente administrado de AWS."
+  },
+  {
+    "id": 728,
+    "question": "Una empresa implementó una aplicación en múltiples Regiones de AWS en todo el mundo y desea mejorar el rendimiento y la disponibilidad de la aplicación. ¿Qué servicio de AWS cumple con estos requisitos?",
+    "options": [
+      "AWS Global Accelerator",
+      "Amazon DataZone",
+      "AWS Cloud Map",
+      "AWS Auto Scaling"
+    ],
+    "correct": [
+      0
+    ],
+    "multiple": false,
+    "explanation": "AWS Global Accelerator enruta el tráfico a través de la red global de AWS hacia el punto de enlace regional más cercano y saludable mediante direcciones IP estáticas anycast."
+  },
+  {
+    "id": 729,
+    "question": "Una empresa desea migrar su base de datos SQL Server local a la nube de AWS y quiere que AWS se encargue de la administración diaria de la base de datos. ¿Qué servicio de AWS cumple con estos requisitos?",
+    "options": [
+      "Amazon EC2 para Microsoft SQL Server",
+      "Amazon DynamoDB",
+      "Amazon RDS",
+      "Amazon Aurora"
+    ],
+    "correct": [
+      2
+    ],
+    "multiple": false,
+    "explanation": "Amazon RDS admite Microsoft SQL Server como servicio administrado, encargándose de parches, copias de seguridad y administración rutinaria."
+  },
+  {
+    "id": 730,
+    "question": "Una empresa necesita filtrado de red sin estado (stateless) para su VPC. ¿Qué servicio, herramienta o característica de AWS cumple con este requisito?",
+    "options": [
+      "AWS PrivateLink",
+      "Grupo de seguridad (Security group)",
+      "Lista de control de acceso a la red (Network ACL)",
+      "AWS WAF"
+    ],
+    "correct": [
+      2
+    ],
+    "multiple": false,
+    "explanation": "Las listas de control de acceso a la red (Network ACLs) realizan filtrado de tráfico sin estado a nivel de subred en una VPC."
+  },
+  {
+    "id": 731,
+    "question": "¿Qué opción es una ventaja de la computación en la nube de AWS que minimiza los costos variables?",
+    "options": [
+      "Alta disponibilidad",
+      "Economías de escala",
+      "Alcance global",
+      "Agilidad"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "Las economías de escala masivas de AWS reducen el costo unitario de la infraestructura, lo que se traduce en precios de pago por uso más bajos para los clientes."
+  },
+  {
+    "id": 732,
+    "question": "Una empresa desea migrar sus aplicaciones basadas en servidor a la nube de AWS y determinar el costo total de propiedad (TCO) de sus recursos de cómputo alojados en AWS. ¿Qué combinación de servicios o herramientas de AWS cumple con estos requisitos? (Seleccione dos).",
+    "options": [
+      "AWS Pricing Calculator",
+      "Migration Evaluator",
+      "AWS Support Center",
+      "AWS Application Discovery Service",
+      "AWS Database Migration Service (AWS DMS)"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "multiple": true,
+    "explanation": "AWS Pricing Calculator estima los costos de los recursos en AWS y Migration Evaluator analiza la infraestructura local para generar casos de negocio y estimaciones de TCO."
+  },
+  {
+    "id": 733,
+    "question": "Una empresa tiene lagos de datos (data lakes) diseñados para cargas de trabajo de computación de alto rendimiento (HPC). ¿Qué tipo de instancia de Amazon EC2 debe usar?",
+    "options": [
+      "Instancias de propósito general (General purpose)",
+      "Instancias optimizadas para cómputo (Compute optimized)",
+      "Instancias optimizadas para memoria (Memory optimized)",
+      "Instancias optimizadas para almacenamiento (Storage optimized)"
+    ],
+    "correct": [
+      3
+    ],
+    "multiple": false,
+    "explanation": "Las instancias optimizadas para almacenamiento ofrecen alto rendimiento de E/S (IOPS) y baja latencia para acceder a grandes volúmenes de datos locales."
+  },
+  {
+    "id": 734,
+    "question": "¿Qué beneficios obtiene una empresa cuando pasa de una arquitectura de TI local a la nube de AWS? (Seleccione dos).",
+    "options": [
+      "Reducción o eliminación de tareas de resolución de problemas de hardware, planificación de capacidad y adquisiciones",
+      "Eliminación de la necesidad de personal de TI capacitado",
+      "Configuración automática de seguridad de todas las aplicaciones migradas a la nube",
+      "Eliminación de la necesidad de planificación de recuperación ante desastres",
+      "Implementación más rápida de nuevas características y aplicaciones"
+    ],
+    "correct": [
+      0,
+      4
+    ],
+    "multiple": true,
+    "explanation": "Migrar a AWS elimina el mantenimiento de hardware físico y la planificación rígida de capacidad, y acelera el despliegue de nuevas aplicaciones y funciones."
+  },
+  {
+    "id": 735,
+    "question": "Una empresa planea migrar a la nube de AWS, está llevando a cabo una transformación organizacional y desea responder mejor a las consultas y comentarios de los clientes. Según AWS CAF, ¿qué tareas debe realizar? (Seleccione dos).",
+    "options": [
+      "Realinear los equipos para centrarse en productos y flujos de valor.",
+      "Crear nuevas propuestas de valor con nuevos productos y servicios.",
+      "Usar métodos ágiles para iterar y evolucionar rápidamente.",
+      "Usar una nueva plataforma de datos y análisis para crear información procesable.",
+      "Migrar y modernizar la infraestructura heredada."
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "multiple": true,
+    "explanation": "Según AWS CAF, realinear equipos en torno a productos y flujos de valor y aplicar métodos ágiles mejora directamente la capacidad de respuesta hacia los clientes."
+  },
+  {
+    "id": 736,
+    "question": "Una empresa que planea migrar a AWS está ubicada en un área aislada con conectividad a Internet limitada y necesita realizar procesamiento local de datos sin una conexión estable. ¿Qué servicio de AWS cumple con estos requisitos?",
+    "options": [
+      "Amazon S3",
+      "AWS Snowball Edge",
+      "AWS Storage Gateway",
+      "AWS Backup"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "AWS Snowball Edge proporciona capacidad de cómputo y almacenamiento local en el borde para entornos con conectividad limitada o nula."
+  },
+  {
+    "id": 737,
+    "question": "Una empresa desea crear consultas de grafos para la detección de patrones de fraude en tiempo real. ¿Qué servicio de AWS cumple con este requisito?",
+    "options": [
+      "Amazon Neptune",
+      "Amazon DynamoDB",
+      "Amazon Timestream",
+      "Amazon Forecast"
+    ],
+    "correct": [
+      0
+    ],
+    "multiple": false,
+    "explanation": "Amazon Neptune es una base de datos de grafos totalmente administrada ideal para analizar relaciones complejas y detectar fraudes en tiempo real."
+  },
+  {
+    "id": 738,
+    "question": "Una empresa desea migrar a la nube de AWS y necesita la capacidad de adquirir recursos cuando son necesarios y liberarlos cuando ya no lo son. ¿Qué concepto de arquitectura de la nube de AWS cumple con estos requisitos?",
+    "options": [
+      "Elasticidad",
+      "Disponibilidad",
+      "Fiabilidad",
+      "Durabilidad"
+    ],
+    "correct": [
+      0
+    ],
+    "multiple": false,
+    "explanation": "La elasticidad permite escalar recursos hacia arriba cuando aumenta la demanda y liberarlos automáticamente cuando disminuye."
+  },
+  {
+    "id": 739,
+    "question": "Una empresa desea implementar una aplicación web como aplicación en contenedores usando un servicio administrado que pueda crear automáticamente imágenes de contenedor desde el código fuente y desplegarla. ¿Qué servicio de AWS cumple con estos requisitos?",
+    "options": [
+      "AWS Elastic Beanstalk",
+      "Amazon Elastic Container Service (Amazon ECS)",
+      "AWS App Runner",
+      "Amazon EC2"
+    ],
+    "correct": [
+      2
+    ],
+    "multiple": false,
+    "explanation": "AWS App Runner compila automáticamente imágenes de contenedor a partir del código fuente y despliega y escala aplicaciones web y APIs sin administrar infraestructura."
+  },
+  {
+    "id": 740,
+    "question": "Una empresa trasladó toda su infraestructura a AWS. Para planificar cada trimestre, el equipo de finanzas desea rastrear los datos de costos y uso de meses anteriores y generar informes automáticamente. ¿Qué servicio o característica de AWS debe usar?",
+    "options": [
+      "Amazon Detective",
+      "AWS Pricing Calculator",
+      "AWS Budgets",
+      "AWS Savings Plans"
+    ],
+    "correct": [
+      2
+    ],
+    "multiple": false,
+    "explanation": "AWS Budgets permite rastrear costos y uso y programar informes automáticos (AWS Budgets Reports) de forma periódica."
+  },
+  {
+    "id": 741,
+    "question": "¿Qué perspectiva del AWS Cloud Adoption Framework (AWS CAF) se enfoca en información en tiempo real y responde preguntas sobre estrategia?",
+    "options": [
+      "Operaciones",
+      "Personas",
+      "Negocio",
+      "Plataforma"
+    ],
+    "correct": [
+      2
+    ],
+    "multiple": false,
+    "explanation": "La perspectiva de Negocio de AWS CAF se centra en alinear la estrategia de la nube con los resultados comerciales y tomar decisiones estratégicas basadas en datos."
+  },
+  {
+    "id": 742,
+    "question": "Una empresa desea migrar sistemas críticos de producción locales a instancias de Amazon EC2 que se utilizarán durante al menos 3 años y quiere minimizar el costo. ¿Qué solución cumple con estos requisitos?",
+    "options": [
+      "Instancias Bajo Demanda (On-Demand)",
+      "Instancias Reservadas",
+      "Instancias Spot",
+      "Capa gratuita de AWS (AWS Free Tier)"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "Las Instancias Reservadas ofrecen hasta un 75% de descuento y capacidad garantizada para cargas de producción críticas con un compromiso de 3 años."
+  },
+  {
+    "id": 743,
+    "question": "¿Qué concepto del AWS Well-Architected Framework representa la capacidad de un sistema para permanecer funcional cuando encuentra problemas operativos?",
+    "options": [
+      "Consistencia",
+      "Elasticidad",
+      "Durabilidad",
+      "Latencia"
+    ],
+    "correct": [
+      2
+    ],
+    "multiple": false,
+    "explanation": "La durabilidad se refiere a la capacidad de un sistema de resistir fallos y preservar datos e integridad operativa frente a problemas."
+  },
+  {
+    "id": 744,
+    "question": "¿Qué pilar del AWS Well-Architected Framework se enfoca en la capacidad de recuperarse automáticamente de interrupciones del servicio?",
+    "options": [
+      "Seguridad",
+      "Eficiencia del rendimiento",
+      "Excelencia operativa",
+      "Fiabilidad"
+    ],
+    "correct": [
+      3
+    ],
+    "multiple": false,
+    "explanation": "El pilar de Fiabilidad se centra en la capacidad de un sistema para recuperarse automáticamente de fallos e interrupciones y satisfacer la demanda."
+  },
+  {
+    "id": 745,
+    "question": "Una empresa tiene varias bases de datos basadas en SQL en un centro de datos y necesita migrarlas a AWS para reducir el costo de operar servidores físicos con la MENOR sobrecarga operativa. ¿Qué servicio de AWS cumple con estos requisitos?",
+    "options": [
+      "Instancias de Amazon EC2",
+      "Amazon RDS",
+      "Amazon DynamoDB",
+      "OpenSearch"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "Amazon RDS es un servicio administrado para bases de datos relacionales SQL que automatiza parches, copias de seguridad y mantenimiento con mínima sobrecarga operativa."
+  },
+  {
+    "id": 746,
+    "question": "Una empresa desea crear, entrenar e implementar modelos de machine learning (ML). ¿Qué servicio de AWS puede usar para cumplir este requisito?",
+    "options": [
+      "Amazon Personalize",
+      "Amazon Comprehend",
+      "Amazon Forecast",
+      "Amazon SageMaker"
+    ],
+    "correct": [
+      3
+    ],
+    "multiple": false,
+    "explanation": "Amazon SageMaker es el servicio totalmente administrado de AWS para construir, entrenar e implementar modelos de machine learning a escala."
+  },
+  {
+    "id": 747,
+    "question": "¿Qué servicio o herramienta de AWS proporciona recomendaciones para ayudar a los usuarios a ajustar el tamaño (rightsize) de las instancias de Amazon EC2 según los datos históricos de uso?",
+    "options": [
+      "AWS Pricing Calculator",
+      "AWS Compute Optimizer",
+      "AWS App Runner",
+      "AWS Systems Manager"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "AWS Compute Optimizer analiza métricas históricas mediante machine learning para recomendar tamaños y tipos óptimos de instancias EC2."
+  },
+  {
+    "id": 748,
+    "question": "Una empresa desea explorar y analizar datos en Amazon S3 mediante un lenguaje de programación (SQL). ¿Qué servicio de AWS cumple con estos requisitos?",
+    "options": [
+      "Amazon Kendra",
+      "Amazon Athena",
+      "Amazon Comprehend",
+      "Amazon SageMaker"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "Amazon Athena es un servicio interactivo sin servidor que permite explorar y consultar datos directamente en Amazon S3 utilizando SQL estándar."
+  },
+  {
+    "id": 749,
+    "question": "Una empresa necesita ejecutar una aplicación en instancias de Amazon EC2 sin interrupciones. ¿Qué opción de compra de instancias EC2 cumplirá este requisito de manera MÁS rentable?",
+    "options": [
+      "Instancias Reservadas Estándar (Standard Reserved Instances)",
+      "Instancias Reservadas Convertibles (Convertible Reserved Instances)",
+      "Instancias Bajo Demanda (On-Demand)",
+      "Instancias Spot"
+    ],
+    "correct": [
+      0
+    ],
+    "multiple": false,
+    "explanation": "Las Instancias Reservadas Estándar ofrecen el mayor descuento frente a On-Demand y garantizan ejecución continua sin interrupciones."
+  },
+  {
+    "id": 750,
+    "question": "Una empresa desea un servicio totalmente administrado que centralice y automatice la protección de datos en los servicios de AWS y cargas de trabajo híbridas. ¿Qué servicio de AWS cumple con estos requisitos?",
+    "options": [
+      "AWS Artifact",
+      "AWS Backup",
+      "AWS Batch",
+      "AWS Shield"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "AWS Backup centraliza y automatiza las copias de seguridad y la protección de datos en múltiples servicios de AWS y entornos híbridos."
+  },
+  {
+    "id": 751,
+    "question": "Una empresa planea migrar su aplicación local a la nube de AWS y necesita recopilar datos de uso y configuración de los componentes de la aplicación. ¿Qué servicio de AWS cumple con estos requisitos?",
+    "options": [
+      "AWS Database Migration Service (AWS DMS)",
+      "AWS Transfer Family",
+      "AWS Application Discovery Service",
+      "AWS Global Accelerator"
+    ],
+    "correct": [
+      2
+    ],
+    "multiple": false,
+    "explanation": "AWS Application Discovery Service recopila datos de utilización, configuración y dependencias de servidores locales para planificar migraciones."
+  },
+  {
+    "id": 752,
+    "question": "¿Qué principio de diseño se alinea con el pilar de Eficiencia del rendimiento del AWS Well-Architected Framework?",
+    "options": [
+      "Usar arquitecturas sin servidor (serverless)",
+      "Escalar horizontalmente",
+      "Medir el costo de las cargas de trabajo",
+      "Usar servicios administrados"
+    ],
+    "correct": [
+      0
+    ],
+    "multiple": false,
+    "explanation": "Usar arquitecturas sin servidor es un principio de diseño del pilar de Eficiencia del rendimiento, ya que elimina la sobrecarga de administrar servidores y escala automáticamente."
+  },
+  {
+    "id": 753,
+    "question": "Una empresa desea proporcionar baja latencia a sus usuarios en todo el mundo. ¿Qué característica de la nube de AWS cumple con este requisito?",
+    "options": [
+      "Infraestructura global",
+      "Precios de pago por uso",
+      "Servicios administrados",
+      "Economías de escala"
+    ],
+    "correct": [
+      0
+    ],
+    "multiple": false,
+    "explanation": "La infraestructura global de AWS (Regiones, Zonas de Disponibilidad y ubicaciones de borde) permite desplegar aplicaciones cerca de los usuarios para reducir la latencia."
+  },
+  {
+    "id": 754,
+    "question": "¿Qué tipo de carga de trabajo debe ejecutar una empresa en instancias Spot de Amazon EC2?",
+    "options": [
+      "Una carga de trabajo de estado estable que requiere una configuración específica de EC2 durante un largo período",
+      "Una carga de trabajo que puede interrumpirse y puede controlar los costos",
+      "Una carga de trabajo de estado estable que no requiere un compromiso a largo plazo",
+      "Una carga de trabajo que no puede interrumpirse y puede controlar los costos"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "Las instancias Spot están diseñadas para cargas de trabajo flexibles y tolerantes a interrupciones que buscan maximizar el ahorro de costos."
+  },
+  {
+    "id": 755,
+    "question": "Una empresa tiene varias cuentas de AWS, necesita recibir una factura consolidada de AWS y debe administrar la seguridad y el cumplimiento de forma centralizada. ¿Qué servicio o característica de AWS debe usar?",
+    "options": [
+      "AWS Cost and Usage Report",
+      "AWS Organizations",
+      "AWS Config",
+      "AWS Security Hub"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "AWS Organizations ofrece facturación consolidada y políticas de control de servicios (SCPs) para gobernar la seguridad y el cumplimiento en múltiples cuentas."
+  },
+  {
+    "id": 756,
+    "question": "¿Para qué caso de uso son MÁS rentables las instancias Bajo Demanda (On-Demand) de Amazon EC2?",
+    "options": [
+      "Transcodificación de video intensiva en cómputo que se puede reiniciar si es necesario",
+      "Una instancia en uso continuo durante 1 mes para realizar pruebas de control de calidad",
+      "Una instancia que ejecuta un servidor web que funcionará durante 1 año",
+      "Una instancia que ejecuta una base de datos que funcionará durante 3 años"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "Las instancias On-Demand son la opción más rentable para cargas a corto plazo (como pruebas de 1 mes) que no justifican compromisos de 1 a 3 años ni toleran interrupciones."
+  },
+  {
+    "id": 757,
+    "question": "Una empresa ha desarrollado una nueva aplicación interna y no tiene forma de determinar ni predecir la demanda de uso que creará. ¿Qué beneficio de la computación en la nube de AWS está buscando?",
+    "options": [
+      "Fácil de usar",
+      "Rentable",
+      "Seguro",
+      "Escalable y de alto rendimiento"
+    ],
+    "correct": [
+      3
+    ],
+    "multiple": false,
+    "explanation": "La escalabilidad en AWS permite ajustar recursos automáticamente ante una demanda impredecible manteniendo un alto rendimiento."
+  },
+  {
+    "id": 758,
+    "question": "¿Qué oferta de AWS puede analizar el entorno de AWS de una empresa para descubrir vulnerabilidades de seguridad en instancias de Amazon EC2?",
+    "options": [
+      "Amazon Inspector",
+      "Amazon Macie",
+      "AWS Shield Standard",
+      "Grupos de seguridad"
+    ],
+    "correct": [
+      0
+    ],
+    "multiple": false,
+    "explanation": "Amazon Inspector es un servicio automatizado de gestión de vulnerabilidades que analiza instancias EC2 y contenedores en busca de vulnerabilidades de software y exposición de red."
+  },
+  {
+    "id": 759,
+    "question": "Una empresa planea incorporar nuevos empleados que trabajarán de forma remota y necesita configurar escritorios virtuales Windows accesibles desde cualquier lugar mediante computadora o navegador web. ¿Qué servicio de AWS cumple con estos requisitos?",
+    "options": [
+      "Hosts Dedicados",
+      "AWS Global Accelerator",
+      "Amazon WorkSpaces",
+      "Amazon CloudFront"
+    ],
+    "correct": [
+      2
+    ],
+    "multiple": false,
+    "explanation": "Amazon WorkSpaces ofrece escritorios virtuales Windows o Linux totalmente administrados en la nube, accesibles desde múltiples dispositivos y navegadores web."
+  },
+  {
+    "id": 760,
+    "question": "Una empresa desea visualizar y administrar los costos y el uso de la nube de AWS durante un período de tiempo específico. ¿Qué servicio o característica de AWS cumple con estos requisitos?",
+    "options": [
+      "Cost Explorer",
+      "Facturación consolidada",
+      "AWS Organizations",
+      "AWS Budgets"
+    ],
+    "correct": [
+      0
+    ],
+    "multiple": false,
+    "explanation": "AWS Cost Explorer proporciona una interfaz gráfica para visualizar, filtrar y analizar los costos y el uso de AWS a lo largo del tiempo."
+  },
+  {
+    "id": 761,
+    "question": "¿Qué servicio de AWS admite motores de bases de datos MySQL?",
+    "options": [
+      "Amazon DynamoDB",
+      "Amazon RDS",
+      "Amazon DocumentDB (con compatibilidad con MongoDB)",
+      "Amazon ElastiCache"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "Amazon RDS admite múltiples motores de bases de datos relacionales administrados, incluido MySQL."
+  },
+  {
+    "id": 762,
+    "question": "Una empresa compró Instancias Reservadas Estándar (RIs) de Amazon EC2 pero necesita mover parte de la carga de trabajo a una familia de instancias diferente. ¿Cómo puede aprovechar las RIs Estándar que ya no necesita?",
+    "options": [
+      "Contactar al equipo de AWS Support y pedirles que vendan las RIs Estándar",
+      "Vender las RIs Estándar en el Amazon EC2 Reserved Instance Marketplace",
+      "Vender las RIs Estándar como vendedor externo en AWS Marketplace",
+      "Convertir las RIs Estándar a Savings Plans"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "Las Instancias Reservadas Estándar no utilizadas pueden venderse a otros clientes de AWS a través del Amazon EC2 Reserved Instance Marketplace."
+  },
+  {
+    "id": 763,
+    "question": "Una empresa lanzará una aplicación crítica para el negocio. Antes del lanzamiento necesita planificación estratégica de AWS y, durante el lanzamiento, gestión de eventos de infraestructura y soporte en tiempo real. ¿Qué debe hacer?",
+    "options": [
+      "Acceder a AWS Trusted Advisor",
+      "Contactar a AWS Partner Network (APN)",
+      "Suscribirse a AWS Enterprise Support",
+      "Contactar a AWS Professional Services"
+    ],
+    "correct": [
+      2
+    ],
+    "multiple": false,
+    "explanation": "AWS Enterprise Support incluye un TAM para planificación estratégica y AWS Infrastructure Event Management (IEM) con soporte en tiempo real durante lanzamientos críticos."
+  },
+  {
+    "id": 764,
+    "question": "Una empresa desea mejorar la productividad de los empleados brindándoles una única interfaz de búsqueda inteligente para buscar preguntas y recuperar respuestas específicas. ¿Qué servicio de AWS cumple con estos requisitos?",
+    "options": [
+      "Amazon Connect",
+      "Amazon Kendra",
+      "Amazon Lex",
+      "Amazon Comprehend"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "Amazon Kendra es un servicio de búsqueda empresarial inteligente impulsado por machine learning que recupera respuestas precisas de múltiples fuentes de datos."
+  },
+  {
+    "id": 765,
+    "question": "Una empresa desea una solución de Amazon S3 que proporcione acceso al almacenamiento de objetos en milisegundos de un solo dígito. ¿Qué solución cumple con estos requisitos?",
+    "options": [
+      "S3 Express One Zone",
+      "S3 Standard",
+      "S3 Glacier Flexible Retrieval",
+      "S3 Glacier Instant Retrieval"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "Amazon S3 Standard ofrece baja latencia y alto rendimiento de propósito general para datos de acceso frecuente."
+  },
+  {
+    "id": 766,
+    "question": "Una empresa ejecuta una carga de trabajo ininterrumpible en Amazon EC2 24/7 y requerirá la misma familia y tipo de instancia durante los próximos 12 meses. ¿Qué combinación de opciones de compra debe elegir para optimizar al MÁXIMO los costos? (Seleccione dos).",
+    "options": [
+      "Instancia Reservada Estándar (Standard Reserved Instance)",
+      "Instancia Reservada Convertible",
+      "Compute Savings Plan",
+      "Instancia Spot",
+      "Pago total por adelantado (All Upfront payment)"
+    ],
+    "correct": [
+      0,
+      4
+    ],
+    "multiple": true,
+    "explanation": "Combinar Instancias Reservadas Estándar con pago total por adelantado (All Upfront) maximiza el descuento para una carga fija e ininterrumpible de 12 meses."
+  },
+  {
+    "id": 767,
+    "question": "Una empresa desea ejecutar el código de su aplicación sin tener que aprovisionar ni administrar servidores. ¿Qué servicio de AWS cumple con este requisito?",
+    "options": [
+      "AWS Glue",
+      "AWS Lambda",
+      "AWS CodeDeploy",
+      "Amazon CodeGuru"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "AWS Lambda es un servicio de cómputo sin servidor que ejecuta código en respuesta a eventos sin aprovisionar ni administrar servidores."
+  },
+  {
+    "id": 768,
+    "question": "Una empresa planea migrar a AWS y necesita comprender el uso y la configuración local existente, pero todavía no desea replicar sus cargas de trabajo a AWS. ¿Qué servicio o herramienta de AWS cumple con estos requisitos?",
+    "options": [
+      "AWS Application Discovery Service",
+      "AWS Application Migration Service",
+      "Cloud Migration Factory",
+      "AWS Transfer Family"
+    ],
+    "correct": [
+      0
+    ],
+    "multiple": false,
+    "explanation": "AWS Application Discovery Service recopila datos de uso y configuración locales para planificar la migración sin replicar todavía las cargas de trabajo."
+  },
+  {
+    "id": 769,
+    "question": "Una empresa desea permitir que sus empleados trabajen de forma remota usando escritorios Windows o Linux con acceso desde cualquier lugar y en cualquier momento mediante cualquier dispositivo compatible. ¿Qué servicio de AWS cumple con estos requisitos?",
+    "options": [
+      "Amazon WorkSpaces",
+      "Amazon AppStream 2.0",
+      "Amazon Keyspaces (for Apache Cassandra)",
+      "AWS Cloud9"
+    ],
+    "correct": [
+      0
+    ],
+    "multiple": false,
+    "explanation": "Amazon WorkSpaces proporciona escritorios virtuales persistentes Windows y Linux accesibles de forma segura desde cualquier dispositivo compatible."
+  },
+  {
+    "id": 770,
+    "question": "Una empresa desea probar una nueva aplicación. ¿Qué principio de AWS ayudará a la empresa a probar la aplicación?",
+    "options": [
+      "Hacer compromisos a largo plazo a cambio de un descuento en costos.",
+      "Escalar hacia arriba y hacia abajo cuando sea necesario sin compromisos a largo plazo.",
+      "Tener control total sobre la infraestructura de la aplicación.",
+      "Administrar todas las tareas de mantenimiento asociadas con la nube."
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "La elasticidad y el modelo sin compromisos a largo plazo permiten aprovisionar recursos rápidamente para pruebas y eliminarlos al terminar."
+  },
+  {
+    "id": 771,
+    "question": "Una empresa planea lanzar un sitio web de comercio electrónico con muchas imágenes y desea mantener el costo dentro de un presupuesto específico. ¿Qué servicio o herramienta de AWS debe usar para monitorear los costos continuos del sitio web?",
+    "options": [
+      "AWS Cost Explorer",
+      "AWS SDKs",
+      "EC2 Image Builder",
+      "AWS CloudFormation"
+    ],
+    "correct": [
+      0
+    ],
+    "multiple": false,
+    "explanation": "AWS Cost Explorer permite visualizar, filtrar y monitorear de forma continua los costos y el uso de AWS por servicio o etiqueta."
+  },
+  {
+    "id": 772,
+    "question": "Una empresa implementó varias aplicaciones públicas detrás de Application Load Balancers y desea mejorar su rendimiento. ¿Qué servicio de AWS cumple con estos requisitos?",
+    "options": [
+      "AWS Global Accelerator",
+      "Amazon Connect",
+      "Amazon ElastiCache",
+      "Amazon CloudWatch"
+    ],
+    "correct": [
+      0
+    ],
+    "multiple": false,
+    "explanation": "AWS Global Accelerator mejora el rendimiento y la disponibilidad de aplicaciones públicas detrás de ALBs enrutando el tráfico por la red global de AWS."
+  },
+  {
+    "id": 773,
+    "question": "Una empresa tiene una aplicación local con tiempos de procesamiento inferiores a 5 minutos que se invoca solo unas pocas veces al día. ¿Qué servicio de AWS respaldará esta aplicación de la manera MÁS rentable?",
+    "options": [
+      "Amazon Elastic Container Service (Amazon ECS)",
+      "AWS Lambda",
+      "Amazon Elastic Kubernetes Service (Amazon EKS)",
+      "Amazon EC2"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "AWS Lambda cobra solo por el tiempo de ejecución en milisegundos, lo que resulta muy económico para tareas cortas (< 15 min) e infrecuentes."
+  },
+  {
+    "id": 774,
+    "question": "Una empresa está aprendiendo sobre las perspectivas del AWS Cloud Adoption Framework (AWS CAF). ¿Qué perspectiva de AWS CAF aborda la capacidad de gestión de estrategias (strategy management)?",
+    "options": [
+      "Perspectiva de Negocio",
+      "Perspectiva de Personas",
+      "Perspectiva de Gobernanza",
+      "Perspectiva de Operaciones"
+    ],
+    "correct": [
+      0
+    ],
+    "multiple": false,
+    "explanation": "La perspectiva de Negocio de AWS CAF incluye la gestión de estrategias para alinear las inversiones en la nube con los objetivos comerciales."
+  },
+  {
+    "id": 775,
+    "question": "Una empresa desea consolidar sus centros de llamadas para mejorar la experiencia de voz y chat de los clientes con los agentes. ¿Qué servicio o herramienta de AWS cumple con estos requisitos?",
+    "options": [
+      "Amazon Simple Notification Service (Amazon SNS)",
+      "AWS Support Center",
+      "Amazon Cognito",
+      "Amazon Connect"
+    ],
+    "correct": [
+      3
+    ],
+    "multiple": false,
+    "explanation": "Amazon Connect es un centro de contacto omnicanal en la nube que unifica las interacciones de voz y chat con los clientes."
+  },
+  {
+    "id": 776,
+    "question": "Una empresa necesita aprovisionar instancias ininterrumpibles de Amazon EC2 cuando sea necesario y pagar la capacidad de cómputo por segundo. ¿Qué opción de compra de EC2 cumple con estos requisitos?",
+    "options": [
+      "Instancias Reservadas",
+      "Instancias Spot",
+      "Instancias Bajo Demanda (On-Demand)",
+      "Instancias Dedicadas"
+    ],
+    "correct": [
+      2
+    ],
+    "multiple": false,
+    "explanation": "Las instancias On-Demand permiten aprovisionar capacidad ininterrumpible bajo demanda con facturación por segundo y sin compromisos."
+  },
+  {
+    "id": 777,
+    "question": "¿Qué servicio de AWS puede migrar instancias de Amazon EC2 de una Región de AWS a otra?",
+    "options": [
+      "AWS Application Migration Service",
+      "AWS Database Migration Service (AWS DMS)",
+      "AWS DataSync",
+      "AWS Migration Hub"
+    ],
+    "correct": [
+      0
+    ],
+    "multiple": false,
+    "explanation": "AWS Application Migration Service (MGN) permite replicar y migrar servidores, incluidas instancias EC2 entre distintas Regiones de AWS."
+  },
+  {
+    "id": 778,
+    "question": "Una empresa necesita bloquear ataques de inyección SQL. ¿Qué servicio o característica de AWS proporciona esta funcionalidad?",
+    "options": [
+      "AWS WAF",
+      "Network ACLs",
+      "Grupos de seguridad",
+      "AWS Trusted Advisor"
+    ],
+    "correct": [
+      0
+    ],
+    "multiple": false,
+    "explanation": "AWS WAF inspecciona solicitudes HTTP/HTTPS en la capa de aplicación y bloquea ataques web comunes como inyección SQL y XSS."
+  },
+  {
+    "id": 779,
+    "question": "Una empresa desea ejecutar su aplicación en instancias de Amazon EC2 pero necesita mantenerla en sus instalaciones locales para cumplir con un requisito normativo. ¿Qué oferta de AWS cumple con estos requisitos?",
+    "options": [
+      "Instancias Dedicadas",
+      "Amazon CloudFront",
+      "AWS Fargate",
+      "AWS Outposts"
+    ],
+    "correct": [
+      3
+    ],
+    "multiple": false,
+    "explanation": "AWS Outposts lleva hardware y servicios nativos de AWS (como EC2) directamente a las instalaciones locales para cumplir con requisitos de residencia de datos."
+  },
+  {
+    "id": 780,
+    "question": "Una empresa desea conectar sus servicios de AWS compatibles y sus VPCs sin exponer su tráfico interno al Internet público. ¿Qué servicio de AWS cumple con estos requisitos?",
+    "options": [
+      "Amazon Inspector",
+      "AWS PrivateLink",
+      "Amazon Connect",
+      "AWS Internet Gateway"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "AWS PrivateLink proporciona conectividad privada entre VPCs y servicios de AWS manteniendo todo el tráfico dentro de la red privada de AWS."
+  },
+  {
+    "id": 781,
+    "question": "¿Qué servicio de AWS puede administrar permisos para recursos de AWS mediante políticas?",
+    "options": [
+      "Amazon Inspector",
+      "Amazon Detective",
+      "AWS Identity and Access Management (IAM)",
+      "Amazon GuardDuty"
+    ],
+    "correct": [
+      2
+    ],
+    "multiple": false,
+    "explanation": "AWS IAM utiliza políticas en formato JSON para definir y administrar permisos granulares sobre los recursos de AWS."
+  },
+  {
+    "id": 782,
+    "question": "Una empresa necesita ejecutar parte de su carga de trabajo en la nube de AWS y mantener otra parte en su propio centro de datos local por motivos de cumplimiento. ¿Qué servicio de AWS cumple con estos requisitos?",
+    "options": [
+      "AWS Config",
+      "AWS Outposts",
+      "Amazon Lightsail",
+      "Amazon Connect"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "AWS Outposts permite ejecutar infraestructura y servicios de AWS dentro del centro de datos local para arquitecturas híbridas con requisitos de cumplimiento."
+  },
+  {
+    "id": 783,
+    "question": "Una empresa desea implementar una aplicación que almacena datos en una base de datos relacional y quiere que AWS administre tareas como copias de seguridad automatizadas e instantáneas. ¿Qué servicio de AWS cumple con estos requisitos?",
+    "options": [
+      "Amazon DocumentDB",
+      "Amazon RDS",
+      "Amazon Elastic Block Store (Amazon EBS)",
+      "Amazon S3"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "Amazon RDS administra bases de datos relacionales e incluye copias de seguridad automatizadas e instantáneas gestionadas por AWS."
+  },
+  {
+    "id": 784,
+    "question": "Una empresa que opera servidores locales decide iniciar una nueva línea de negocio y requiere servidores adicionales. ¿Qué ventaja de la computación en la nube puede ayudarle a aprovisionar infraestructura adicional lo más rápido posible?",
+    "options": [
+      "Beneficiarse de economías de escala masivas",
+      "Aumentar la velocidad y la agilidad",
+      "Cambiar gastos fijos por gastos variables",
+      "Expandirse globalmente en minutos"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "Aumentar la velocidad y la agilidad permite aprovisionar nuevos recursos de TI en minutos en lugar de esperar semanas por hardware físico."
+  },
+  {
+    "id": 785,
+    "question": "Una empresa que tiene un plan AWS Enterprise Support necesita proteger sus aplicaciones contra ataques DDoS y requiere acceso al AWS DDoS Response Team (DRT) las 24 horas del día, los 7 días de la semana. ¿Qué servicio de AWS cumple con estos requisitos?",
+    "options": [
+      "AWS Shield Standard",
+      "AWS Shield Advanced",
+      "AWS Firewall Manager",
+      "AWS WAF"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "AWS Shield Advanced proporciona protección DDoS avanzada y acceso 24/7 al AWS DDoS Response Team (DRT)."
+  },
+  {
+    "id": 786,
+    "question": "Una empresa desea conectar cargas de trabajo que se ejecutan en AWS con cargas de trabajo que se ejecutan en sus instalaciones locales. ¿Qué modelo de implementación cumple con este requisito?",
+    "options": [
+      "Nube híbrida (Hybrid cloud)",
+      "Nube privada (Private cloud)",
+      "Solo nube (Cloud only)",
+      "Nube comunitaria (Community cloud)"
+    ],
+    "correct": [
+      0
+    ],
+    "multiple": false,
+    "explanation": "El modelo de nube híbrida conecta e integra recursos en la nube pública (AWS) con infraestructura local (on-premises)."
+  },
+  {
+    "id": 787,
+    "question": "¿Cómo se benefician los usuarios de la mayor velocidad y agilidad de la nube de AWS en comparación con los entornos locales tradicionales?",
+    "options": [
+      "Los usuarios obtienen almacenamiento gratuito ilimitado para todas las aplicaciones.",
+      "Los usuarios pueden eliminar la necesidad de personal técnico de TI.",
+      "Los usuarios pueden eliminar el tiempo necesario para planificar la capacidad de la carga de trabajo.",
+      "Los usuarios pueden reducir el tiempo para aprovisionar recursos de TI."
+    ],
+    "correct": [
+      3
+    ],
+    "multiple": false,
+    "explanation": "La velocidad y agilidad de AWS reducen el tiempo de aprovisionamiento de recursos de TI de semanas o meses a solo minutos."
+  },
+  {
+    "id": 788,
+    "question": "¿Qué responsabilidad comparten el cliente y AWS según el modelo de responsabilidad compartida de AWS?",
+    "options": [
+      "Seguridad física de los centros de datos",
+      "Disponibilidad de las Regiones de AWS",
+      "Cifrado de datos en reposo",
+      "Mantenimiento del hardware de red"
+    ],
+    "correct": [
+      2
+    ],
+    "multiple": false,
+    "explanation": "El cifrado de datos en reposo es compartido: AWS provee los mecanismos y servicios (como KMS), y el cliente decide habilitarlo y gestionar sus claves y políticas."
+  },
+  {
+    "id": 789,
+    "question": "Una empresa necesita revisar su historial de gastos en la nube de AWS por departamento, donde cada departamento tiene su propia cuenta de AWS. ¿Qué característica o herramienta de AWS puede usar?",
+    "options": [
+      "AWS Budgets",
+      "Cost Explorer",
+      "AWS Purchase Order Management",
+      "AWS Cost Anomaly Detection"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "AWS Cost Explorer permite revisar y desglosar el historial de gastos entre múltiples cuentas vinculadas (por departamento, cuenta o etiqueta)."
+  },
+  {
+    "id": 790,
+    "question": "Una empresa desea que su carga de trabajo funcione de manera consistente y correcta. ¿Qué beneficio de la computación en la nube de AWS representa este objetivo?",
+    "options": [
+      "Seguridad",
+      "Elasticidad",
+      "Precios de pago por uso",
+      "Fiabilidad"
+    ],
+    "correct": [
+      3
+    ],
+    "multiple": false,
+    "explanation": "La fiabilidad se refiere a la capacidad de una carga de trabajo para desempeñar su función prevista de manera consistente y correcta."
+  },
+  {
+    "id": 791,
+    "question": "Una empresa desea migrar a AWS evitando grandes pagos por adelantado y minimizando los costos iniciales durante la migración de infraestructura de TI. ¿Qué beneficio de la nube de AWS cumple con estos requisitos?",
+    "options": [
+      "Infraestructura global",
+      "Alta disponibilidad",
+      "Precios de pago por uso (Pay-as-you-go)",
+      "Servicios administrados"
+    ],
+    "correct": [
+      2
+    ],
+    "multiple": false,
+    "explanation": "El modelo de precios de pago por uso elimina las grandes inversiones iniciales de capital y permite pagar solo por los recursos consumidos."
+  },
+  {
+    "id": 792,
+    "question": "¿Qué beneficio de la computación en la nube de AWS proporciona menor latencia entre los usuarios y las aplicaciones?",
+    "options": [
+      "Agilidad",
+      "Economías de escala",
+      "Alcance global (Global reach)",
+      "Precios de pago por uso"
+    ],
+    "correct": [
+      2
+    ],
+    "multiple": false,
+    "explanation": "El alcance global de AWS permite desplegar aplicaciones en Regiones y ubicaciones de borde cercanas a los usuarios, reduciendo la latencia de red."
+  },
+  {
+    "id": 793,
+    "question": "Una empresa está migrando su carga de trabajo de un entorno local a AWS. ¿Qué costos podrá eliminar con esta migración? (Seleccione dos).",
+    "options": [
+      "Costos de centros de datos",
+      "Costos de seguridad de datos",
+      "Costos fijos",
+      "Costos de monitoreo",
+      "Costos de capacitación y desarrollo"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "multiple": true,
+    "explanation": "Al migrar a AWS, la empresa elimina los costos de operar centros de datos físicos y los costos fijos de adquisición de hardware (CapEx)."
+  },
+  {
+    "id": 794,
+    "question": "Una empresa migró su aplicación principal a múltiples cargas de trabajo en la nube de AWS y desea mejorar su fiabilidad. ¿Qué principio de diseño en la nube debe implementar?",
+    "options": [
+      "Maximizar la utilización.",
+      "Desacoplar los componentes.",
+      "Ajustar el tamaño de los recursos.",
+      "Adoptar un modelo de consumo."
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "Desacoplar los componentes mejora la fiabilidad y el aislamiento de fallos, evitando que el fallo de un componente afecte a toda la aplicación."
+  },
+  {
+    "id": 795,
+    "question": "¿Qué recurso está siempre disponible sin costo para los usuarios?",
+    "options": [
+      "AWS Developer Support",
+      "AWS re:Post",
+      "La API de AWS Support",
+      "Un Administrador Técnico de Cuentas (TAM) de AWS"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "AWS re:Post es la plataforma comunitaria gratuita de preguntas y respuestas de AWS, disponible sin costo para todos los usuarios."
+  },
+  {
+    "id": 796,
+    "question": "Una empresa necesita ejecutar sus cargas de trabajo personalizadas que no son de producción en AWS de forma rápida y rentable; estas cargas pueden recuperarse fácilmente de interrupciones. ¿Qué modelo de precios debe usar?",
+    "options": [
+      "Instancias Reservadas",
+      "Instancias Bajo Demanda (On-Demand)",
+      "Instancias Spot",
+      "Hosts Dedicados"
+    ],
+    "correct": [
+      2
+    ],
+    "multiple": false,
+    "explanation": "Las instancias Spot ofrecen el menor costo para cargas de trabajo no productivas y tolerantes a interrupciones."
+  },
+  {
+    "id": 797,
+    "question": "¿Por qué una revisión de AWS Well-Architected es una parte fundamental del proceso de diseño en la nube?",
+    "options": [
+      "Una revisión Well-Architected es obligatoria antes de que una carga de trabajo pueda ejecutarse en AWS.",
+      "Una revisión Well-Architected ayuda a identificar brechas de diseño y a evaluar decisiones de diseño y documentos relacionados.",
+      "Una revisión Well-Architected es un mecanismo de auditoría que forma parte de los requisitos de los acuerdos de nivel de servicio (SLA).",
+      "Una revisión Well-Architected elimina la necesidad de auditorías continuas y pruebas de cumplimiento."
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "Una revisión Well-Architected es una evaluación opcional pero recomendada que identifica riesgos, brechas de diseño y mejoras frente a las prácticas recomendadas de AWS."
+  },
+  {
+    "id": 798,
+    "question": "¿Qué caso de uso de carga de trabajo es apropiado para AWS Lambda?",
+    "options": [
+      "Tareas que se ejecutan sin interrupción durante varios días",
+      "Cargas de trabajo variables con tiempos de ejecución inferiores a 10 minutos",
+      "Tareas de aprendizaje profundo que requieren una instancia con GPU",
+      "Tareas que requieren una instancia de computación de alto rendimiento (HPC)"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "AWS Lambda tiene un límite máximo de 15 minutos por ejecución y es ideal para cargas de trabajo variables de corta duración."
+  },
+  {
+    "id": 799,
+    "question": "¿Qué información se encuentra en un informe de credenciales de AWS Identity and Access Management (IAM)? (Seleccione dos).",
+    "options": [
+      "La fecha y hora en que se utilizó por última vez la contraseña de un usuario de IAM para iniciar sesión en la Consola de administración de AWS.",
+      "El tipo de dispositivo de autenticación multifactor (MFA) asignado a un usuario de IAM.",
+      "El identificador del navegador User-Agent de cada usuario de IAM conectado actualmente.",
+      "Si se ha habilitado la autenticación multifactor (MFA) para un usuario de IAM.",
+      "El número de intentos fallidos de inicio de sesión de cada usuario de IAM en los últimos 30 días."
+    ],
+    "correct": [
+      0,
+      3
+    ],
+    "multiple": true,
+    "explanation": "El informe de credenciales de IAM incluye cuándo se usó por última vez la contraseña de cada usuario y si tiene habilitado MFA."
+  },
+  {
+    "id": 800,
+    "question": "Una empresa ejecuta sus cargas de trabajo en las instalaciones y desea comparar el costo de ejecutarlas localmente con el costo de ejecutarlas en AWS. ¿Qué servicio de AWS cumple con este requisito?",
+    "options": [
+      "AWS Cost Explorer",
+      "AWS Budgets",
+      "AWS Pricing Calculator",
+      "AWS Trusted Advisor"
+    ],
+    "correct": [
+      2
+    ],
+    "multiple": false,
+    "explanation": "AWS Pricing Calculator permite estimar el costo de ejecutar las cargas de trabajo en AWS para compararlo con los costos locales actuales."
+  },
+  {
+    "id": 801,
+    "question": "Una empresa desea crear e implementar aplicaciones que atenderán a usuarios de todo el mundo con una latencia de milisegundos de un solo dígito. ¿Qué servicio o recurso de AWS cumple con estos requisitos?",
+    "options": [
+      "AWS Direct Connect",
+      "AWS Global Accelerator",
+      "AWS Config",
+      "Grupos de seguridad"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false,
+    "explanation": "AWS Global Accelerator enruta el tráfico de usuarios globales a través de la red privada global de AWS hacia el punto de enlace saludable más cercano, reduciendo la latencia."
+  },
+  {
+    "id": 802,
+    "question": "Una empresa desea migrar una base de datos Microsoft SQL Server local a AWS y reutilizar sus licencias existentes en la nube. ¿Qué estrategia de licenciamiento cumple con estos requisitos?",
+    "options": [
+      "Usar Hosts Dedicados para seguir una estrategia de traer su propia licencia (BYOL).",
+      "Comprar licencias de SQL Server a AWS.",
+      "Convertir las licencias locales en licencias personalizadas.",
+      "Migrar la base de datos sin licencias."
+    ],
+    "correct": [
+      0
+    ],
+    "multiple": false,
+    "explanation": "Los Hosts Dedicados proporcionan servidores físicos dedicados que permiten cumplir con los requisitos de licenciamiento BYOL para software como Microsoft SQL Server."
   }
 ];
